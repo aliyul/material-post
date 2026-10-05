@@ -228,6 +228,7 @@ const urlMappingReadyMixMoneyMasterMoneyChild = {
   "https://www.betonjayareadymix.com/2018/08/karya-beton-karawang.html": "Karya Beton Karawang",
   "https://www.betonjayareadymix.com/2018/08/karya-beton-jogja.html": "Karya Beton Jogja",
   "https://www.betonjayareadymix.com/2018/08/karya-beton-bali.html": "Karya Beton Bali",
+  "https://www.betonjayareadymix.com/2018/08/karya-beton-tanjung-priok.html": "Karya Beton Tanjung Priok",
   "https://www.betonjayareadymix.com/2018/08/farika-beton-terdekat.html": "Farika Beton Terdekat",
   "https://www.betonjayareadymix.com/2018/08/farika-beton-jakarta.html": "Farika Beton Jakarta",
   "https://www.betonjayareadymix.com/2018/08/farika-beton-bogor.html": "Farika Beton Bogor",
