@@ -152,6 +152,13 @@ const urlMappingBajaRinganFromMoneyMasterToMoneyPage = {
 const urlMappingBesiBetonFromMoneyMasterToMoneyPage = {
   "https://www.betonjayareadymix.com/p/harga-besi-beton.html": "Harga Besi Beton"
 };
+// ═════════════════════════════════════════════════════════════════════
+// 📂 PARENT: besi-bangunan (Money-Master)
+// ➔ CHILD: Money-Page (Pricing Hub Utama)
+// ═════════════════════════════════════════════════════════════════════
+const urlMappingBesiBangunanFromMoneyMasterToMoneyPage = {
+  "https://www.betonjayareadymix.com/2019/04/harga-besi-bangunan.html": "Harga Besi Bangunan"
+};
 
 // ═════════════════════════════════════════════════════════════════════
 // 📂 PARENT: wiremesh (Money-Master) ➔ Money-Page
@@ -193,6 +200,15 @@ const urlMappingScaffoldingFromMoneyMasterToMoneyPage = {
 // ═════════════════════════════════════════════════════════════════════
 const urlMappingReadyMixFromMoneyMasterToMoneyPage = {
   "https://www.betonjayareadymix.com/p/harga-ready-mix.html": "Harga Ready Mix"
+};
+
+// ═════════════════════════════════════════════════════════════════════
+// 📂 PARENT: beton-ready-mix (Money-Master)
+// ➔ CHILD: Money-Page (Pricing Hub & Katalog Utama)
+// ═════════════════════════════════════════════════════════════════════
+const urlMappingBetonReadyMixFromMoneyMasterToMoneyPage = {
+  "https://www.betonjayareadymix.com/2018/04/harga-beton-cor.html": "Harga Beton Cor",
+  "https://www.betonjayareadymix.com/2021/03/jual-beton-ready-mix.html": "Jual Beton Ready Mix"
 };
 // ============================================================
 // [SUB2] - MATERIAL READY MIX
@@ -425,7 +441,8 @@ const urlMappingMaterialLainnya = {
         urlMappingAluminiumFromMoneyMasterToMoneyPage,
         urlMappingScaffoldingFromMoneyMasterToMoneyPage,
         urlMappingReadyMixFromMoneyMasterToMoneyPage,
-     
+        urlMappingBetonReadyMixFromMoneyMasterToMoneyPage,
+        
        // urlMappingMaterialReadyMix,
         urlMappingMaterialDindingPenutup,
         urlMappingMaterialPekerjaanTanahJalan,
@@ -793,6 +810,19 @@ function initMaterialKons() {
                 { name: 'Daftar Material Struktur Bangunan', url: 'https://www.betonjayareadymix.com/p/daftar-material-struktur-bangunan.html' },
                 { name: 'Perbandingan Material Struktur Bangunan', url: 'https://www.betonjayareadymix.com/p/perbandingan-material-struktur-bangunan.html' },
                  { name: 'Ready Mix', url: 'https://www.betonjayareadymix.com/p/ready-mix.html' }
+            ],
+            'MATERIAL_KONSTRUKSI'
+        );
+    }
+    if (urlMappingBetonReadyMixFromMoneyMasterToMoneyPage[cleanUrlMaterialKons]) {
+        generateBreadcrumbShared(
+            urlMappingBetonReadyMixFromMoneyMasterToMoneyPage,
+            cleanUrlMaterialKons,
+            [
+                { name: 'Material Konstruksi', url: 'https://www.betonjayareadymix.com/p/material-konstruksi.html' },
+                { name: 'Daftar Material Struktur Bangunan', url: 'https://www.betonjayareadymix.com/p/daftar-material-struktur-bangunan.html' },
+                { name: 'Perbandingan Material Struktur Bangunan', url: 'https://www.betonjayareadymix.com/p/perbandingan-material-struktur-bangunan.html' },
+                 { name: 'Beton Ready Mix', url: 'https://www.betonjayareadymix.com/p/beton-ready-mix.html' }
             ],
             'MATERIAL_KONSTRUKSI'
         );
