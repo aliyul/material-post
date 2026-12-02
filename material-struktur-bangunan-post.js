@@ -1075,525 +1075,316 @@ const urlMappingSemenInstanPost = {
   // "https://www.betonjayareadymix.com/2019/08/takaran-semen-instan.html": "Takaran Semen Instan", 
 };
 
-// ============================================================
-// BESI BANGUNAN POST - MONEY PAGE (HARGA & TOKO)
-// Parent: Besi Bangunan (/p/besi-bangunan.html)
-// 🧠 SEO NOTE: Semua URL di bawah ini adalah [MONEY PAGE] untuk target keyword harga besi.
-// Breadcrumb: Home > Material Konstruksi > Material Struktur Bangunan > Besi Bangunan > [Nama Post]
-// ============================================================
-
-const urlMappingBesiBangunanPost = {
-  // ============================================================
-  // [MONEY PAGE] - HARGA BESI BANGUNAN (MASTER)
-  // ============================================================
-  "https://www.betonjayareadymix.com/2019/04/harga-besi-bangunan.html": "Harga Besi Bangunan",  // TYPE: MONEY_MASTER
-  //buat dibawah Harga Besi Bangunan untuk Harga Pagar Besi Ulir
+// ═════════════════════════════════════════════════════════════════════
+// 📂 PARENT: besi-bangunan (Money-Master)
+// ➔ CHILD: Variant (Jenis Besi, Promo, & Supplier)
+// ═════════════════════════════════════════════════════════════════════
+const urlMappingBesiBangunanFromMoneyMasterToVariant = {
+  "https://www.betonjayareadymix.com/2019/04/harga-besi-plat.html": "Harga Besi Plat",
+  "https://www.betonjayareadymix.com/2019/04/harga-besi-siku.html": "Harga Besi Siku",
+  "https://www.betonjayareadymix.com/2019/04/harga-besi-unp.html": "Harga Besi UNP",
+  "https://www.betonjayareadymix.com/2019/04/harga-besi-cnp.html": "Harga Besi CNP",
+  "https://www.betonjayareadymix.com/2019/04/harga-besi-hollow.html": "Harga Besi Hollow",
+  "https://www.betonjayareadymix.com/2019/04/harga-besi-h-beam.html": "Harga Besi H-Beam",
+  "https://www.betonjayareadymix.com/2019/04/harga-besi-pipa.html": "Harga Besi Pipa",
   "https://www.betonjayareadymix.com/2018/11/harga-pagar-besi-ulir.html": "Harga Pagar Besi Ulir",
-  // ============================================================
-  // [MONEY PAGE] - VARIASI HARGA
-  // ============================================================
-  "https://www.betonjayareadymix.com/2019/04/besi-bangunan-harga-terbaru.html": "Besi Bangunan Harga Terbaru",  // TYPE: MONEY_MASTER
-  
-  // ============================================================
-  // [MONEY PAGE] - TOKO & DISTRIBUTOR
-  // ============================================================
-  "https://www.betonjayareadymix.com/2019/04/toko-besi-bangunan-terdekat.html": "Toko Besi Bangunan Terdekat",  // TYPE: MONEY_MASTER
-  "https://www.betonjayareadymix.com/2019/04/distributor-besi-bangunan-terlengkap.html": "Distributor Besi Bangunan Terlengkap",  // TYPE: MONEY_MASTER
-  "https://www.betonjayareadymix.com/2019/04/supplier-besi-bangunan-harga-grosir.html": "Supplier Besi Bangunan Harga Grosir",  // TYPE: MONEY_MASTER
-  
-  // ============================================================
-  // [SUB1] - DAFTAR PRODUK & PROMO (INFORMASIONAL)
-  // 🧠 TYPE: SUB1 (WAJIB tampil di breadcrumb)
-  // ============================================================
-  "https://www.betonjayareadymix.com/2019/04/daftar-produk-besi-bangunan.html": "Daftar Produk Besi Bangunan", 
-  "https://www.betonjayareadymix.com/2019/04/promo-diskon-besi-bangunan.html": "Promo & Diskon Besi Bangunan" 
+  "https://www.betonjayareadymix.com/2019/04/promo-diskon-besi-bangunan.html": "Promo Diskon Besi Bangunan",
+  "https://www.betonjayareadymix.com/2019/04/besi-bangunan-harga-terbaru.html": "Besi Bangunan Harga Terbaru",
+  "https://www.betonjayareadymix.com/2019/04/distributor-besi-bangunan-terlengkap.html": "Distributor Besi Bangunan Terlengkap",
+  "https://www.betonjayareadymix.com/2019/04/supplier-besi-bangunan-harga-grosir.html": "Supplier Besi Bangunan Harga Grosir"
+};
+// ═════════════════════════════════════════════════════════════════════
+// 📂 PARENT: besi-bangunan (Money-Master)
+// ➔ CHILD: Money-Child (Layanan Lokal)
+// ═════════════════════════════════════════════════════════════════════
+const urlMappingBesiBangunanFromMoneyMasterToMoneyChild = {
+  "https://www.betonjayareadymix.com/2019/04/toko-besi-bangunan-terdekat.html": "Toko Besi Bangunan Terdekat"
 };
 
-// ============================================================
-// BAJA KONVENSIONAL POST - MONEY PAGE (HARGA PROFIL BAJA)
-// Parent: Baja Konvensional (/p/baja-konvensional.html)
-// 🧠 SEO NOTE: Semua URL adalah [MONEY PAGE] untuk harga profil baja (H Beam, Pipa, Plat, Siku, UNP, CNP, Hollow)
-// Breadcrumb: Home > Material Konstruksi > Material Struktur Bangunan > Baja Konvensional > [Nama Post]
-// ============================================================
-
-const urlMappingBajaKonvensionalPost = {
-  // ============================================================
-  // [MONEY PAGE] - HARGA PROFIL BAJA
-  // 🧠 TYPE: MONEY_MASTER (semua adalah harga)
-  // ============================================================
-  "https://www.betonjayareadymix.com/2019/04/harga-besi-h-beam.html": "Harga Besi H Beam",  // TYPE: MONEY_MASTER
-  "https://www.betonjayareadymix.com/2019/04/harga-besi-pipa.html": "Harga Besi Pipa",  // TYPE: MONEY_MASTER
-  "https://www.betonjayareadymix.com/2019/04/harga-besi-plat.html": "Harga Besi Plat",  // TYPE: MONEY_MASTER
-  "https://www.betonjayareadymix.com/2019/04/harga-besi-siku.html": "Harga Besi Siku",  // TYPE: MONEY_MASTER
-  "https://www.betonjayareadymix.com/2019/04/harga-besi-unp.html": "Harga Besi UNP",  // TYPE: MONEY_MASTER
-  "https://www.betonjayareadymix.com/2019/04/harga-besi-cnp.html": "Harga Besi CNP",  // TYPE: MONEY_MASTER
-  "https://www.betonjayareadymix.com/2019/04/harga-besi-hollow.html": "Harga Besi Hollow"  // TYPE: MONEY_MASTER
+// ═════════════════════════════════════════════════════════════════════
+// 📂 PARENT: baja-ringan (Money-Master) ➔ Variant
+// ═════════════════════════════════════════════════════════════════════
+const urlMappingBajaRinganFromMoneyMasterToVariant = {
+  //fokus informasi
+  "https://www.betonjayareadymix.com/2019/04/baja-ringan-struktur.html": "Baja Ringan Struktur",
+  "https://www.betonjayareadymix.com/2019/04/baja-ringan-reng.html": "Baja Ringan Reng",
+  "https://www.betonjayareadymix.com/2019/04/baja-ringan-kaso.html": "Baja Ringan Kaso"
+};
+const urlMappingHargaBajaRinganFromMoneyPageToVariant = {
+  "https://www.betonjayareadymix.com/2019/04/harga-baja-ringan-murah.html": "Harga Baja Ringan Murah",
+  "https://www.betonjayareadymix.com/2019/04/harga-baja-ringan-termurah.html": "Harga Baja Ringan Termurah",
+  "https://www.betonjayareadymix.com/2019/04/harga-baja-ringan-reng.html": "Harga Baja Ringan Reng",
+  "https://www.betonjayareadymix.com/2019/04/harga-baja-ringan-kaso.html": "Harga Baja Ringan Kaso",
+  "https://www.betonjayareadymix.com/2019/04/harga-baja-ringan-lembaran.html": "Harga Baja Ringan Lembaran",
+  "https://www.betonjayareadymix.com/2019/04/harga-baja-ringan-lengkap.html": "Harga Baja Ringan Lengkap",
+  "https://www.betonjayareadymix.com/2019/04/harga-baja-ringan-full.html": "Harga Baja Ringan Full",
+  "https://www.betonjayareadymix.com/2019/04/harga-baja-ringan-cnp.html": "Harga Baja Ringan CNP",
+  "https://www.betonjayareadymix.com/2019/04/harga-baja-ringan-canal-c-75.html": "Harga Baja Ringan Canal C 75",
+  "https://www.betonjayareadymix.com/2019/04/harga-baja-ringan-c75.html": "Harga Baja Ringan C75",
+  "https://www.betonjayareadymix.com/2019/04/harga-baja-ringan-buat-atap-rumah.html": "Harga Baja Ringan Buat Atap Rumah",
+  "https://www.betonjayareadymix.com/2019/04/harga-baja-ringan-bekas.html": "Harga Baja Ringan Bekas",
+  "https://www.betonjayareadymix.com/2019/04/harga-baja-ringan-batangan.html": "Harga Baja Ringan Batangan",
+  "https://www.betonjayareadymix.com/2019/04/harga-baja-ringan-atap-rumah.html": "Harga Baja Ringan Atap Rumah",
+  "https://www.betonjayareadymix.com/2019/04/harga-baja-ringan-atap-genteng.html": "Harga Baja Ringan Atap Genteng",
+  "https://www.betonjayareadymix.com/2019/04/harga-baja-ringan-atap-spandek-per-meter.html": "Harga Baja Ringan Atap Spandek per Meter",
+  "https://www.betonjayareadymix.com/2019/04/harga-baja-ringan-atap-spandek.html": "Harga Baja Ringan Atap Spandek",
+  "https://www.betonjayareadymix.com/2019/04/reng-baja-ringan-harga.html": "Reng Baja Ringan Harga",
+  "https://www.betonjayareadymix.com/2019/04/harga-reng-baja-ringan.html": "Harga Reng Baja Ringan",
+  "https://www.betonjayareadymix.com/2019/04/harga-baja-ringan-per-lembar.html": "Harga Baja Ringan per Lembar",
+  "https://www.betonjayareadymix.com/2019/04/harga-baja-ringan-per-meter.html": "Harga Baja Ringan per Meter",
+  "https://www.betonjayareadymix.com/2019/04/baja-ringan-per-meter.html": "Baja Ringan per Meter",
+  "https://www.betonjayareadymix.com/2019/04/harga-baja-ringan-per-batang.html": "Harga Baja Ringan per Batang",
+  "https://www.betonjayareadymix.com/2019/04/baja-ringan-per-batang.html": "Baja Ringan per Batang",
+  "https://www.betonjayareadymix.com/2019/04/harga-reng-baja-ringan-per-batang.html": "Harga Reng Baja Ringan per Batang",
+  "https://www.betonjayareadymix.com/2019/04/harga-baja-ringan-bekas-per-kilo.html": "Harga Baja Ringan Bekas per Kilo",
+  "https://www.betonjayareadymix.com/2019/04/harga-reng-baja-ringan-6-meter.html": "Harga Reng Baja Ringan 6 Meter",
+  "https://www.betonjayareadymix.com/2019/04/harga-baja-ringan-saat-ini.html": "Harga Baja Ringan Saat Ini",
+  "https://www.betonjayareadymix.com/2019/04/harga-baja-ringan-075-full.html": "Harga Baja Ringan 0.75 Full",
+  "https://www.betonjayareadymix.com/2019/04/harga-baja-ringan-untuk-eternit.html": "Harga Baja Ringan untuk Eternit",
+  "https://www.betonjayareadymix.com/2019/04/harga-baja-ringan-segi-empat.html": "Harga Baja Ringan Segi Empat",
+  "https://www.betonjayareadymix.com/2019/04/harga-baja-ringan-dan-reng.html": "Harga Baja Ringan dan Reng",
+  "https://www.betonjayareadymix.com/2019/04/harga-baja-ringan-cnp-075.html": "Harga Baja Ringan CNP 0.75",
+  "https://www.betonjayareadymix.com/2019/04/harga-baja-ringan-buat-kanopi.html": "Harga Baja Ringan Buat Kanopi",
+  "https://www.betonjayareadymix.com/2019/04/harga-baja-ringan-per-kilogram.html": "Harga Baja Ringan per Kilogram",
+  "https://www.betonjayareadymix.com/2019/04/harga-baja-ringan-per-lonjor.html": "Harga Baja Ringan per Lonjor"
+};
+// ═════════════════════════════════════════════════════════════════════
+// 📂 PARENT: baja-ringan (Money-Master) ➔ Money-Child
+// ═════════════════════════════════════════════════════════════════════
+const urlMappingHargaBajaRinganFromMoneyPageToMoneyChild = {
+  "https://www.betonjayareadymix.com/2021/03/harga-baja-ringan-di-jakarta.html": "Harga Baja Ringan di Jakarta",
+  "https://www.betonjayareadymix.com/2021/03/harga-baja-ringan-bogor.html": "Harga Baja Ringan Bogor",
+  "https://www.betonjayareadymix.com/2021/03/harga-baja-ringan-depok.html": "Harga Baja Ringan Depok",
+  "https://www.betonjayareadymix.com/2021/03/harga-baja-ringan-tangerang.html": "Harga Baja Ringan Tangerang",
+  "https://www.betonjayareadymix.com/2021/03/harga-baja-ringan-bekasi.html": "Harga Baja Ringan Bekasi",
+  "https://www.betonjayareadymix.com/2021/03/harga-baja-ringan-kota-bekasi.html": "Harga Baja Ringan Kota Bekasi",
+  "https://www.betonjayareadymix.com/2021/03/harga-baja-ringan-cikarang.html": "Harga Baja Ringan Cikarang",
+  "https://www.betonjayareadymix.com/2021/03/harga-baja-ringan-karawang.html": "Harga Baja Ringan Karawang",
+  "https://www.betonjayareadymix.com/2021/03/harga-baja-ringan-sumedang-utara.html": "Harga Baja Ringan Sumedang Utara",
+  "https://www.betonjayareadymix.com/2021/03/harga-baja-ringan-cimahi.html": "Harga Baja Ringan Cimahi",
+  "https://www.betonjayareadymix.com/2021/03/harga-baja-ringan-karawang-barat.html": "Harga Baja Ringan Karawang Barat",
+  "https://www.betonjayareadymix.com/2021/03/harga-baja-ringan-karawang-timur.html": "Harga Baja Ringan Karawang Timur",
+  "https://www.betonjayareadymix.com/2021/03/harga-baja-ringan-bandung.html": "Harga Baja Ringan Bandung",
+  "https://www.betonjayareadymix.com/2021/03/harga-baja-ringan-garut.html": "Harga Baja Ringan Garut",
+  "https://www.betonjayareadymix.com/2021/03/harga-baja-ringan-purwakarta.html": "Harga Baja Ringan Purwakarta",
+  "https://www.betonjayareadymix.com/2021/03/harga-baja-ringan-cirebon.html": "Harga Baja Ringan Cirebon",
+  "https://www.betonjayareadymix.com/2021/03/baja-ringan-harga-karawang-timur.html": "Baja Ringan Harga Karawang Timur",
+  "https://www.betonjayareadymix.com/2021/03/baja-ringan-harga-kota-bekasi.html": "Baja Ringan Harga Kota Bekasi",
+  "https://www.betonjayareadymix.com/2021/03/baja-ringan-harga-cianjur.html": "Baja Ringan Harga Cianjur",
+  "https://www.betonjayareadymix.com/2021/03/baja-ringan-harga-purwakarta.html": "Baja Ringan Harga Purwakarta",
+  "https://www.betonjayareadymix.com/2021/03/baja-ringan-harga-cirebon.html": "Baja Ringan Harga Cirebon",
+  "https://www.betonjayareadymix.com/2021/03/baja-ringan-harga-cimahi.html": "Baja Ringan Harga Cimahi",
+  "https://www.betonjayareadymix.com/2021/03/baja-ringan-harga-bogor.html": "Baja Ringan Harga Bogor",
+  "https://www.betonjayareadymix.com/2021/03/reng-baja-ringan-harga-bandung.html": "Reng Baja Ringan Harga Bandung",
+  "https://www.betonjayareadymix.com/2021/03/reng-baja-ringan-harga-bogor.html": "Reng Baja Ringan Harga Bogor",
+  "https://www.betonjayareadymix.com/2021/03/reng-baja-ringan-harga-depok.html": "Reng Baja Ringan Harga Depok",
+  "https://www.betonjayareadymix.com/2021/03/reng-baja-ringan-harga-kota-bekasi.html": "Reng Baja Ringan Harga Kota Bekasi",
+  "https://www.betonjayareadymix.com/2021/03/reng-baja-ringan-harga-bekasi.html": "Reng Baja Ringan Harga Bekasi",
+  "https://www.betonjayareadymix.com/2021/03/reng-baja-ringan-harga-sukabumi.html": "Reng Baja Ringan Harga Sukabumi",
+  "https://www.betonjayareadymix.com/2021/03/harga-baja-ringan-cileunyi.html": "Harga Baja Ringan Cileunyi",
+  "https://www.betonjayareadymix.com/2021/03/harga-baja-ringan-caringin.html": "Harga Baja Ringan Caringin",
+  "https://www.betonjayareadymix.com/2021/03/harga-baja-ringan-sukaraja.html": "Harga Baja Ringan Sukaraja",
+  "https://www.betonjayareadymix.com/2021/03/harga-baja-ringan-cikampek.html": "Harga Baja Ringan Cikampek",
+  "https://www.betonjayareadymix.com/2021/03/harga-baja-ringan-jatibarang.html": "Harga Baja Ringan Jatibarang",
+  "https://www.betonjayareadymix.com/2021/03/harga-baja-ringan-cibinong.html": "Harga Baja Ringan Cibinong",
+  "https://www.betonjayareadymix.com/2021/03/harga-baja-ringan-cileungsi.html": "Harga Baja Ringan Cileungsi",
+  "https://www.betonjayareadymix.com/2021/03/baja-ringan-harga-ciomas.html": "Baja Ringan Harga Ciomas",
+  "https://www.betonjayareadymix.com/2021/03/baja-ringan-harga-cikampek.html": "Baja Ringan Harga Cikampek",
+  "https://www.betonjayareadymix.com/2021/03/baja-ringan-harga-lembang.html": "Baja Ringan Harga Lembang",
+  "https://www.betonjayareadymix.com/2021/03/baja-ringan-harga-caringin.html": "Baja Ringan Harga Caringin",
+  "https://www.betonjayareadymix.com/2021/03/baja-ringan-harga-dramaga.html": "Baja Ringan Harga Dramaga",
+  "https://www.betonjayareadymix.com/2021/03/baja-ringan-harga-cibinong.html": "Baja Ringan Harga Cibinong",
+  "https://www.betonjayareadymix.com/2021/03/baja-ringan-harga-cileungsi.html": "Baja Ringan Harga Cileungsi",
+  "https://www.betonjayareadymix.com/2021/03/baja-ringan-harga-kemang.html": "Baja Ringan Harga Kemang",
+  "https://www.betonjayareadymix.com/2021/03/harga-baja-ringan-gunung-putri.html": "Harga Baja Ringan Gunung Putri",
+  "https://www.betonjayareadymix.com/2021/03/harga-baja-ringan-telukjambe-timur.html": "Harga Baja Ringan Telukjambe Timur",
+  "https://www.betonjayareadymix.com/2021/03/harga-baja-ringan-parung-panjang.html": "Harga Baja Ringan Parung Panjang",
+  "https://www.betonjayareadymix.com/2021/03/harga-baja-ringan-bojong-gede.html": "Harga Baja Ringan Bojong Gede",
+  "https://www.betonjayareadymix.com/2021/03/baja-ringan-harga-gunung-putri.html": "Baja Ringan Harga Gunung Putri",
+  "https://www.betonjayareadymix.com/2021/03/baja-ringan-harga-telukjambe-timur.html": "Baja Ringan Harga Telukjambe Timur",
+  "https://www.betonjayareadymix.com/2021/03/baja-ringan-harga-bojong-gede.html": "Baja Ringan Harga Bojong Gede",
+  "https://www.betonjayareadymix.com/2021/03/baja-ringan-harga-parung-panjang.html": "Baja Ringan Harga Parung Panjang",
+  "https://www.betonjayareadymix.com/2021/03/baja-ringan-harga-tajur-halang.html": "Baja Ringan Harga Tajur Halang"
 };
 
-// ============================================================
-// BAJA RINGAN STRUKTUR POST - MONEY PAGE & SUB1
-// Parent: Baja Ringan Struktur (/p/baja-ringan-struktur.html)
-// 🧠 SEO NOTE: Harga adalah [MONEY PAGE], edukasi/panduan adalah [SUB1]
-// Breadcrumb: Home > Material Konstruksi > Material Struktur Bangunan > Baja Ringan Struktur > [Nama Post]
-// ============================================================
 
-const urlMappingBajaRinganStrukturPost = {
-  // ============================================================
-  // [MONEY PAGE] - HARGA BAJA RINGAN (UMUM & PER UNIT)
-  // 🧠 TYPE: MONEY_MASTER (semua diawali "harga")
-  // ============================================================
-  "https://www.betonjayareadymix.com/2019/04/baja-ringan-harga.html": "Baja Ringan Harga",  // TYPE: MONEY_MASTER
-  "https://www.betonjayareadymix.com/2019/04/harga-baja-ringan.html": "Harga Baja Ringan",  // TYPE: MONEY_MASTER
-  "https://www.betonjayareadymix.com/2019/04/harga-baja-ringan-murah.html": "Harga Baja Ringan Murah",  // TYPE: MONEY_MASTER
-  "https://www.betonjayareadymix.com/2019/04/baja-ringan.html": "Baja Ringan",  // TYPE: MONEY_MASTER
-  "https://www.betonjayareadymix.com/2019/04/harga-baja-ringan-termurah.html": "Harga Baja Ringan Termurah",  // TYPE: MONEY_MASTER
-  "https://www.betonjayareadymix.com/2019/04/harga-baja-ringan-lembaran.html": "Harga Baja Ringan Lembaran",  // TYPE: MONEY_MASTER
-  "https://www.betonjayareadymix.com/2019/04/harga-baja-ringan-saat-ini.html": "Harga Baja Ringan Saat Ini",  // TYPE: MONEY_MASTER
-  "https://www.betonjayareadymix.com/2019/04/harga-baja-ringan-lengkap.html": "Harga Baja Ringan Lengkap",  // TYPE: MONEY_MASTER
-  "https://www.betonjayareadymix.com/2019/04/harga-baja-ringan-075-full.html": "Harga Baja Ringan 0.75 Full",  // TYPE: MONEY_MASTER
-  "https://www.betonjayareadymix.com/2019/04/harga-baja-ringan-full.html": "Harga Baja Ringan Full",  // TYPE: MONEY_MASTER
-  "https://www.betonjayareadymix.com/2019/04/harga-baja-ringan-untuk-eternit.html": "Harga Baja Ringan Untuk Eternit",  // TYPE: MONEY_MASTER
-  "https://www.betonjayareadymix.com/2019/04/harga-baja-ringan-segi-empat.html": "Harga Baja Ringan Segi Empat",  // TYPE: MONEY_MASTER
-  "https://www.betonjayareadymix.com/2019/04/harga-baja-ringan-dan-reng.html": "Harga Baja Ringan dan Reng",  // TYPE: MONEY_MASTER
-  "https://www.betonjayareadymix.com/2019/04/harga-baja-ringan-cnp.html": "Harga Baja Ringan CNP",  // TYPE: MONEY_MASTER
-  "https://www.betonjayareadymix.com/2019/04/harga-baja-ringan-canal-c-75.html": "Harga Baja Ringan Canal C75",  // TYPE: MONEY_MASTER
-  "https://www.betonjayareadymix.com/2019/04/harga-baja-ringan-cnp-075.html": "Harga Baja Ringan CNP 0.75",  // TYPE: MONEY_MASTER
-  "https://www.betonjayareadymix.com/2019/04/harga-baja-ringan-c75.html": "Harga Baja Ringan C75",  // TYPE: MONEY_MASTER
-  "https://www.betonjayareadymix.com/2019/04/harga-baja-ringan-buat-kanopi.html": "Harga Baja Ringan Buat Kanopi",  // TYPE: MONEY_MASTER
-  "https://www.betonjayareadymix.com/2019/04/harga-baja-ringan-buat-atap-rumah.html": "Harga Baja Ringan Buat Atap Rumah",  // TYPE: MONEY_MASTER
-  "https://www.betonjayareadymix.com/2019/04/harga-baja-ringan-bekas-per-kilo.html": "Harga Baja Ringan Bekas per Kilo",  // TYPE: MONEY_MASTER
-  "https://www.betonjayareadymix.com/2019/04/harga-baja-ringan-bekas.html": "Harga Baja Ringan Bekas",  // TYPE: MONEY_MASTER
-  "https://www.betonjayareadymix.com/2019/04/harga-baja-ringan-batangan.html": "Harga Baja Ringan Batangan",  // TYPE: MONEY_MASTER
-  "https://www.betonjayareadymix.com/2019/04/harga-baja-ringan-atap-rumah.html": "Harga Baja Ringan Atap Rumah",  // TYPE: MONEY_MASTER
-  "https://www.betonjayareadymix.com/2019/04/harga-baja-ringan-atap-genteng.html": "Harga Baja Ringan Atap Genteng",  // TYPE: MONEY_MASTER
-  "https://www.betonjayareadymix.com/2019/04/harga-baja-ringan-atap-spandek-per-meter.html": "Harga Baja Ringan Atap Spandek per Meter",  // TYPE: MONEY_MASTER
-  "https://www.betonjayareadymix.com/2019/04/harga-baja-ringan-atap-spandek.html": "Harga Baja Ringan Atap Spandek",  // TYPE: MONEY_MASTER
-  
-  // ============================================================
-  // [MONEY CHILD] - HARGA PER KOTA/KABUPATEN
-  // 🧠 TYPE: MONEY_CHILD (ada nama lokasi di akhir)
-  // ============================================================
-  "https://www.betonjayareadymix.com/2019/05/harga-baja-ringan-di-jakarta.html": "Harga Baja Ringan di Jakarta",  // TYPE: MONEY_CHILD
-  "https://www.betonjayareadymix.com/2019/05/harga-baja-ringan-bogor.html": "Harga Baja Ringan Bogor",  // TYPE: MONEY_CHILD
-  "https://www.betonjayareadymix.com/2019/05/harga-baja-ringan-depok.html": "Harga Baja Ringan Depok",  // TYPE: MONEY_CHILD
-  "https://www.betonjayareadymix.com/2019/05/harga-baja-ringan-tangerang.html": "Harga Baja Ringan Tangerang",  // TYPE: MONEY_CHILD
-  "https://www.betonjayareadymix.com/2019/05/harga-baja-ringan-bekasi.html": "Harga Baja Ringan Bekasi",  // TYPE: MONEY_CHILD
-  "https://www.betonjayareadymix.com/2019/05/harga-baja-ringan-kota-bekasi.html": "Harga Baja Ringan Kota Bekasi",  // TYPE: MONEY_CHILD
-  "https://www.betonjayareadymix.com/2019/05/harga-baja-ringan-cikarang.html": "Harga Baja Ringan Cikarang",  // TYPE: MONEY_CHILD
-  "https://www.betonjayareadymix.com/2019/05/harga-baja-ringan-karawang.html": "Harga Baja Ringan Karawang",  // TYPE: MONEY_CHILD
-  "https://www.betonjayareadymix.com/2019/05/harga-baja-ringan-sumedang-utara.html": "Harga Baja Ringan Sumedang Utara",  // TYPE: MONEY_CHILD
-  "https://www.betonjayareadymix.com/2019/05/harga-baja-ringan-cileunyi.html": "Harga Baja Ringan Cileunyi",  // TYPE: MONEY_CHILD
-  "https://www.betonjayareadymix.com/2019/05/harga-baja-ringan-cimahi.html": "Harga Baja Ringan Cimahi",  // TYPE: MONEY_CHILD
-  "https://www.betonjayareadymix.com/2019/05/harga-baja-ringan-caringin.html": "Harga Baja Ringan Caringin",  // TYPE: MONEY_CHILD
-  "https://www.betonjayareadymix.com/2019/05/harga-baja-ringan-karawang-barat.html": "Harga Baja Ringan Karawang Barat",  // TYPE: MONEY_CHILD
-  "https://www.betonjayareadymix.com/2019/05/harga-baja-ringan-gunung-putri.html": "Harga Baja Ringan Gunung Putri",  // TYPE: MONEY_CHILD
-  "https://www.betonjayareadymix.com/2019/05/harga-baja-ringan-sukaraja.html": "Harga Baja Ringan Sukaraja",  // TYPE: MONEY_CHILD
-  "https://www.betonjayareadymix.com/2019/05/harga-baja-ringan-karawang-timur.html": "Harga Baja Ringan Karawang Timur",  // TYPE: MONEY_CHILD
-  "https://www.betonjayareadymix.com/2019/05/harga-baja-ringan-bandung.html": "Harga Baja Ringan Bandung",  // TYPE: MONEY_CHILD
-  "https://www.betonjayareadymix.com/2019/05/harga-baja-ringan-garut.html": "Harga Baja Ringan Garut",  // TYPE: MONEY_CHILD
-  "https://www.betonjayareadymix.com/2019/05/harga-baja-ringan-purwakarta.html": "Harga Baja Ringan Purwakarta",  // TYPE: MONEY_CHILD
-  "https://www.betonjayareadymix.com/2019/05/harga-baja-ringan-cikampek.html": "Harga Baja Ringan Cikampek",  // TYPE: MONEY_CHILD
-  "https://www.betonjayareadymix.com/2019/05/harga-baja-ringan-cirebon.html": "Harga Baja Ringan Cirebon",  // TYPE: MONEY_CHILD
-  "https://www.betonjayareadymix.com/2019/05/harga-baja-ringan-telukjambe-timur.html": "Harga Baja Ringan Telukjambe Timur",  // TYPE: MONEY_CHILD
-  "https://www.betonjayareadymix.com/2019/05/harga-baja-ringan-jatibarang.html": "Harga Baja Ringan Jatibarang",  // TYPE: MONEY_CHILD
-  "https://www.betonjayareadymix.com/2019/05/harga-baja-ringan-parung-panjang.html": "Harga Baja Ringan Parung Panjang",  // TYPE: MONEY_CHILD
-  "https://www.betonjayareadymix.com/2019/05/harga-baja-ringan-cibinong.html": "Harga Baja Ringan Cibinong",  // TYPE: MONEY_CHILD
-  "https://www.betonjayareadymix.com/2019/05/harga-baja-ringan-cileungsi.html": "Harga Baja Ringan Cileungsi",  // TYPE: MONEY_CHILD
-  "https://www.betonjayareadymix.com/2019/05/harga-baja-ringan-bojong-gede.html": "Harga Baja Ringan Bojong Gede",  // TYPE: MONEY_CHILD
-  
-  // ============================================================
-  // [MONEY CHILD] - BAJA RINGAN HARGA (VARIASI KEYWORD + LOKASI)
-  // 🧠 TYPE: MONEY_CHILD (ada nama lokasi di akhir)
-  // ============================================================
-  "https://www.betonjayareadymix.com/2019/05/baja-ringan-harga-karawang-timur.html": "Baja Ringan Harga Karawang Timur",  // TYPE: MONEY_CHILD
-  "https://www.betonjayareadymix.com/2019/05/baja-ringan-harga-gunung-putri.html": "Baja Ringan Harga Gunung Putri",  // TYPE: MONEY_CHILD
-  "https://www.betonjayareadymix.com/2019/05/baja-ringan-harga-ciomas.html": "Baja Ringan Harga Ciomas",  // TYPE: MONEY_CHILD
-  "https://www.betonjayareadymix.com/2019/05/baja-ringan-harga-kota-bekasi.html": "Baja Ringan Harga Kota Bekasi",  // TYPE: MONEY_CHILD
-  "https://www.betonjayareadymix.com/2019/05/baja-ringan-harga-cikampek.html": "Baja Ringan Harga Cikampek",  // TYPE: MONEY_CHILD
-  "https://www.betonjayareadymix.com/2019/05/baja-ringan-harga-lembang.html": "Baja Ringan Harga Lembang",  // TYPE: MONEY_CHILD
-  "https://www.betonjayareadymix.com/2019/05/baja-ringan-harga-cianjur.html": "Baja Ringan Harga Cianjur",  // TYPE: MONEY_CHILD
-  "https://www.betonjayareadymix.com/2019/05/baja-ringan-harga-caringin.html": "Baja Ringan Harga Caringin",  // TYPE: MONEY_CHILD
-  "https://www.betonjayareadymix.com/2019/05/baja-ringan-harga-purwakarta.html": "Baja Ringan Harga Purwakarta",  // TYPE: MONEY_CHILD
-  "https://www.betonjayareadymix.com/2019/05/baja-ringan-harga-cirebon.html": "Baja Ringan Harga Cirebon",  // TYPE: MONEY_CHILD
-  "https://www.betonjayareadymix.com/2019/05/baja-ringan-harga-cimahi.html": "Baja Ringan Harga Cimahi",  // TYPE: MONEY_CHILD
-  "https://www.betonjayareadymix.com/2019/05/baja-ringan-harga-bogor.html": "Baja Ringan Harga Bogor",  // TYPE: MONEY_CHILD
-  "https://www.betonjayareadymix.com/2019/05/baja-ringan-harga-dramaga.html": "Baja Ringan Harga Dramaga",  // TYPE: MONEY_CHILD
-  "https://www.betonjayareadymix.com/2019/05/baja-ringan-harga-cibinong.html": "Baja Ringan Harga Cibinong",  // TYPE: MONEY_CHILD
-  "https://www.betonjayareadymix.com/2019/05/baja-ringan-harga-cileungsi.html": "Baja Ringan Harga Cileungsi",  // TYPE: MONEY_CHILD
-  "https://www.betonjayareadymix.com/2019/05/baja-ringan-harga-telukjambe-timur.html": "Baja Ringan Harga Telukjambe Timur",  // TYPE: MONEY_CHILD
-  "https://www.betonjayareadymix.com/2019/05/baja-ringan-harga-bojong-gede.html": "Baja Ringan Harga Bojong Gede",  // TYPE: MONEY_CHILD
-  "https://www.betonjayareadymix.com/2019/05/baja-ringan-harga-parung-panjang.html": "Baja Ringan Harga Parung Panjang",  // TYPE: MONEY_CHILD
-  "https://www.betonjayareadymix.com/2019/05/baja-ringan-harga-kemang.html": "Baja Ringan Harga Kemang",  // TYPE: MONEY_CHILD
-  "https://www.betonjayareadymix.com/2019/05/baja-ringan-harga-tajur-halang.html": "Baja Ringan Harga Tajur Halang",  // TYPE: MONEY_CHILD
-  
-  // ============================================================
-  // [MONEY CHILD] - RENG BAJA RINGAN HARGA (LOKASI)
-  // 🧠 TYPE: MONEY_CHILD (ada nama lokasi di akhir)
-  // ============================================================
-  "https://www.betonjayareadymix.com/2019/05/reng-baja-ringan-harga-bandung.html": "Reng Baja Ringan Harga Bandung",  // TYPE: MONEY_CHILD
-  "https://www.betonjayareadymix.com/2019/05/reng-baja-ringan-harga-bogor.html": "Reng Baja Ringan Harga Bogor",  // TYPE: MONEY_CHILD
-  "https://www.betonjayareadymix.com/2019/05/reng-baja-ringan-harga-depok.html": "Reng Baja Ringan Harga Depok",  // TYPE: MONEY_CHILD
-  "https://www.betonjayareadymix.com/2019/05/reng-baja-ringan-harga-kota-bekasi.html": "Reng Baja Ringan Harga Kota Bekasi",  // TYPE: MONEY_CHILD
-  "https://www.betonjayareadymix.com/2019/05/reng-baja-ringan-harga-bekasi.html": "Reng Baja Ringan Harga Bekasi",  // TYPE: MONEY_CHILD
-  "https://www.betonjayareadymix.com/2019/05/reng-baja-ringan-harga-sukabumi.html": "Reng Baja Ringan Harga Sukabumi",  // TYPE: MONEY_CHILD
-  
-  // ============================================================
-  // [SUB1] - UKURAN & PERHITUNGAN (INFORMASIONAL)
-  // 🧠 TYPE: SUB1 (WAJIB tampil di breadcrumb)
-  // ============================================================
-  "https://www.betonjayareadymix.com/2019/04/reng-baja-ringan-harga.html": "Reng Baja Ringan Harga", 
-  "https://www.betonjayareadymix.com/2019/04/harga-reng-baja-ringan-6-meter.html": "Harga Reng Baja Ringan 6 Meter", 
-  "https://www.betonjayareadymix.com/2019/04/harga-reng-baja-ringan-per-batang.html": "Harga Reng Baja Ringan Per Batang", 
-  "https://www.betonjayareadymix.com/2019/04/harga-reng-baja-ringan.html": "Harga Reng Baja Ringan", 
-  "https://www.betonjayareadymix.com/2019/04/harga-baja-ringan-reng.html": "Harga Baja Ringan Reng", 
-  "https://www.betonjayareadymix.com/2019/04/harga-baja-ringan-kaso.html": "Harga Baja Ringan Kaso", 
-  "https://www.betonjayareadymix.com/2019/04/baja-ringan-reng.html": "Baja Ringan Reng", 
-  "https://www.betonjayareadymix.com/2019/04/baja-ringan-kaso.html": "Baja Ringan Kaso", 
-  "https://www.betonjayareadymix.com/2019/04/harga-baja-ringan-per-kilogram.html": "Harga Baja Ringan Per Kilogram", 
-  "https://www.betonjayareadymix.com/2019/04/harga-baja-ringan-per-lembar.html": "Harga Baja Ringan Per Lembar", 
-  "https://www.betonjayareadymix.com/2019/04/harga-baja-ringan-per-lonjor.html": "Harga Baja Ringan Per Lonjor", 
-  "https://www.betonjayareadymix.com/2019/04/harga-baja-ringan-per-meter.html": "Harga Baja Ringan Per Meter", 
-  "https://www.betonjayareadymix.com/2019/04/baja-ringan-per-meter.html": "Baja Ringan Per Meter", 
-  "https://www.betonjayareadymix.com/2019/04/harga-baja-ringan-per-batang.html": "Harga Baja Ringan Per Batang", 
-  "https://www.betonjayareadymix.com/2019/04/baja-ringan-per-batang.html": "Baja Ringan Per Batang" 
-};
-// ============================================================
-// BEKISTING POST - SUB1 & MONEY PAGE
-// Parent: Bekisting (/p/bekisting.html)
-// 🧠 SEO NOTE: Harga adalah [MONEY PAGE], jenis/edukasi adalah [SUB1]
-// Breadcrumb: Home > Material Konstruksi > Material Struktur Bangunan > Bekisting > [Nama Post]
-// ============================================================
-
-const urlMappingBekistingPost = {
-  // ============================================================
-  // [MONEY PAGE] - HARGA BEKISTING (WAJIB TAMPIL)
-  // ============================================================
-  "https://www.betonjayareadymix.com/2019/05/harga-bekisting.html": "Harga Bekisting",  // TYPE: MONEY_MASTER
-  
-  // ============================================================
-  // [SUB1] - JENIS & APLIKASI BEKISTING (INFORMASIONAL, WAJIB TAMPIL)
-  // ============================================================
-  "https://www.betonjayareadymix.com/2019/05/bekisting-panel.html": "Bekisting Panel", 
-  "https://www.betonjayareadymix.com/2019/05/bekisting-modular.html": "Bekisting Modular", 
-  "https://www.betonjayareadymix.com/2019/05/bekisting-plastik.html": "Bekisting Plastik", 
-  "https://www.betonjayareadymix.com/2019/05/bekisting-aluminum.html": "Bekisting Aluminum", 
-  "https://www.betonjayareadymix.com/2019/05/bekisting-dak-beton.html": "Bekisting Dak Beton", 
-  "https://www.betonjayareadymix.com/2019/05/bekisting-kolom.html": "Bekisting Kolom", 
-  "https://www.betonjayareadymix.com/2019/05/bekisting-sloof.html": "Bekisting Sloof", 
-  "https://www.betonjayareadymix.com/2019/05/bekisting-ring-balok.html": "Bekisting Ring Balok", 
-  "https://www.betonjayareadymix.com/2019/05/bekisting-beton-pracetak.html": "Bekisting Beton Pracetak", 
-  "https://www.betonjayareadymix.com/2019/05/bekisting-beton-ready-mix.html": "Bekisting Beton Ready Mix" 
+// ═════════════════════════════════════════════════════════════════════
+// 📂 PARENT: aluminium (Money-Master) ➔ Variant
+// ═════════════════════════════════════════════════════════════════════
+const urlMappingAluminiumFromMoneyMasterToVariant = {
+  //fokus informasi
+    "https://www.betonjayareadymix.com/2019/05/perbedaan-aluminium-dan-baja-ringan.html": "Perbedaan Aluminium dan Baja Ringan",
+  "https://www.betonjayareadymix.com/2019/05/jenis-aluminium-bangunan.html": "Jenis Aluminium Bangunan",
+  "https://www.betonjayareadymix.com/2019/05/aluminium-hollow.html": "Aluminium Hollow",
+  "https://www.betonjayareadymix.com/2019/05/aluminium-acp.html": "Aluminium ACP"
+ 
 };
 
-// ============================================================
-// ALUMINIUM POST - SUB1 (EDUKASI) & MONEY PAGE (HARGA)
-// Parent: Aluminium (/p/aluminium.html)
-// 🧠 SEO NOTE: Harga adalah [MONEY PAGE], edukasi/perbedaan adalah [SUB1]
-// Breadcrumb: Home > Material Konstruksi > Material Struktur Bangunan > Aluminium > [Nama Post]
-// ============================================================
-
-const urlMappingAluminiumPost = {
-  // ============================================================
-  // [SUB1] - EDUKASI & PERBEDAAN ALUMINIUM (WAJIB TAMPIL)
-  // ============================================================
-  "https://www.betonjayareadymix.com/2019/05/aluminium-anti-karat.html": "Aluminium Anti Karat untuk Konstruksi Bangunan", 
-  "https://www.betonjayareadymix.com/2019/05/perbedaan-aluminium-dan-baja-ringan.html": "Perbedaan Aluminium dan Baja Ringan untuk Konstruksi", 
-  "https://www.betonjayareadymix.com/2019/05/jenis-aluminium-bangunan.html": "Jenis Aluminium Bangunan dan Kegunaannya", 
-  "https://www.betonjayareadymix.com/2019/05/aluminium-acp.html": "Aluminium ACP (Aluminium Composite Panel)", 
-  "https://www.betonjayareadymix.com/2019/05/aluminium-foil-bangunan.html": "Aluminium Foil untuk Bangunan", 
-  "https://www.betonjayareadymix.com/2019/05/aluminium-profil.html": "Aluminium Profil untuk Konstruksi", 
-  "https://www.betonjayareadymix.com/2019/05/aluminium-untuk-kanopi.html": "Aluminium untuk Kanopi", 
-  "https://www.betonjayareadymix.com/2019/05/aluminium-untuk-partisi.html": "Aluminium untuk Partisi Bangunan", 
-  "https://www.betonjayareadymix.com/2019/05/aluminium-untuk-pintu-jendela.html": "Aluminium untuk Pintu dan Jendela", 
-  "https://www.betonjayareadymix.com/2019/05/aluminium-lembaran.html": "Aluminium Lembaran untuk Konstruksi", 
-  "https://www.betonjayareadymix.com/2019/05/aluminium-hollow.html": "Aluminium Hollow untuk Bangunan", 
-  
-  // ============================================================
-  // [MONEY PAGE] - HARGA ALUMINIUM (WAJIB TAMPIL)
-  // ============================================================
-  "https://www.betonjayareadymix.com/2019/05/harga-aluminium-acp.html": "Harga Aluminium ACP Terbaru",  // TYPE: MONEY_MASTER
-  "https://www.betonjayareadymix.com/2019/05/harga-aluminium-per-kg.html": "Harga Aluminium per Kg",  // TYPE: MONEY_MASTER
-  "https://www.betonjayareadymix.com/2019/05/harga-aluminium-hollow.html": "Harga Aluminium Hollow Terbaru",  // TYPE: MONEY_MASTER
-  "https://www.betonjayareadymix.com/2019/05/harga-aluminium.html": "Harga Aluminium Terbaru"  // TYPE: MONEY_MASTER
+// ═════════════════════════════════════════════════════════════════════
+// 📂 PARENT: harga-aluminium (Money-Page)
+// ➔ CHILD: Variant (Perbandingan material)
+// ═════════════════════════════════════════════════════════════════════
+const urlMappingHargaAluminiumFromMoneyPageToVariant = {
+  //fokus harga
+  "https://www.betonjayareadymix.com/2019/05/harga-aluminium-acp.html": "Harga Aluminium ACP",
+  "https://www.betonjayareadymix.com/2019/05/aluminium-foil-bangunan.html": "Aluminium Foil Bangunan",
+  "https://www.betonjayareadymix.com/2019/05/aluminium-profil.html": "Aluminium Profil",
+  "https://www.betonjayareadymix.com/2019/05/aluminium-lembaran.html": "Aluminium Lembaran",
+  "https://www.betonjayareadymix.com/2019/05/aluminium-anti-karat.html": "Aluminium Anti Karat",
+  "https://www.betonjayareadymix.com/2019/05/aluminium-untuk-kanopi.html": "Aluminium untuk Kanopi",
+  "https://www.betonjayareadymix.com/2019/05/aluminium-untuk-partisi.html": "Aluminium untuk Partisi",
+  "https://www.betonjayareadymix.com/2019/05/aluminium-untuk-pintu-jendela.html": "Aluminium untuk Pintu Jendela",
+  "https://www.betonjayareadymix.com/2019/05/harga-aluminium-per-kg.html": "Harga Aluminium per Kg",
+  "https://www.betonjayareadymix.com/2019/05/harga-aluminium-hollow.html": "Harga Aluminium Hollow"
 };
 
-// ============================================================
-// BAJA TULANGAN POST - MONEY PAGE (HARGA BESI BETON)
-// Parent: Baja Tulangan (/p/baja-tulangan.html)
-// 🧠 SEO NOTE: Semua URL adalah [MONEY PAGE] untuk harga besi beton, besi behel, dll.
-// Breadcrumb: Home > Material Konstruksi > Material Struktur Bangunan > Baja Tulangan > [Nama Post]
-// ============================================================
-
-const urlMappingBajaTulanganPost = {
-  // ============================================================
-  // [MONEY PAGE] - BESI BETON (UMUM)
-  // ============================================================
-  "https://www.betonjayareadymix.com/2019/05/besi-beton.html": "Besi Beton",  // TYPE: MONEY_MASTER
-  "https://www.betonjayareadymix.com/2019/05/harga-besi-beton.html": "Harga Besi Beton",  // TYPE: MONEY_MASTER
-  "https://www.betonjayareadymix.com/2019/05/harga-besi-beton-per-kg.html": "Harga Besi Beton per Kg",  // TYPE: MONEY_MASTER
-  "https://www.betonjayareadymix.com/2019/05/daftar-harga-besi-beton.html": "Daftar Harga Besi Beton",  // TYPE: MONEY_MASTER
-  "https://www.betonjayareadymix.com/2019/05/harga-besi-beton-12mm-per-batang.html": "Harga Besi Beton 12mm per Batang",  // TYPE: MONEY_MASTER
-  "https://www.betonjayareadymix.com/2019/05/harga-besi-beton-10mm.html": "Harga Besi Beton 10mm",  // TYPE: MONEY_MASTER
-  "https://www.betonjayareadymix.com/2019/05/harga-besi-beton-12mm.html": "Harga Besi Beton 12mm",  // TYPE: MONEY_MASTER
-  
-  // ============================================================
-  // [MONEY PAGE] - HARGA PER KOTA (MONEY_CHILD)
-  // ============================================================
-  "https://www.betonjayareadymix.com/2019/05/harga-besi-beton-garut.html": "Harga Besi Beton Garut",  // TYPE: MONEY_CHILD
-  "https://www.betonjayareadymix.com/2019/05/harga-besi-beton-bandung.html": "Harga Besi Beton Bandung",  // TYPE: MONEY_CHILD
-  "https://www.betonjayareadymix.com/2019/05/harga-besi-beton-karawang.html": "Harga Besi Beton Karawang",  // TYPE: MONEY_CHILD
-  "https://www.betonjayareadymix.com/2019/05/harga-besi-beton-bekasi.html": "Harga Besi Beton Bekasi",  // TYPE: MONEY_CHILD
-  "https://www.betonjayareadymix.com/2019/05/harga-besi-beton-tangerang.html": "Harga Besi Beton Tangerang",  // TYPE: MONEY_CHILD
-  "https://www.betonjayareadymix.com/2019/05/harga-besi-beton-depok.html": "Harga Besi Beton Depok",  // TYPE: MONEY_CHILD
-  "https://www.betonjayareadymix.com/2019/05/harga-besi-beton-bogor.html": "Harga Besi Beton Bogor",  // TYPE: MONEY_CHILD
-  "https://www.betonjayareadymix.com/2019/05/harga-besi-beton-jakarta.html": "Harga Besi Beton Jakarta",  // TYPE: MONEY_CHILD
-  
-  // ============================================================
-  // [MONEY PAGE] - BESI BETON ULIR
-  // ============================================================
-  "https://www.betonjayareadymix.com/2019/05/harga-besi-beton-ulir-per-kg.html": "Harga Besi Beton Ulir per Kg",  // TYPE: MONEY_MASTER
-  "https://www.betonjayareadymix.com/2019/05/harga-besi-beton-ulir-10-mm.html": "Harga Besi Beton Ulir 10 mm",  // TYPE: MONEY_MASTER
-  "https://www.betonjayareadymix.com/2019/05/harga-besi-beton-ulir-12-mm.html": "Harga Besi Beton Ulir 12 mm",  // TYPE: MONEY_MASTER
-  "https://www.betonjayareadymix.com/2019/05/harga-besi-beton-ulir-13-mm.html": "Harga Besi Beton Ulir 13 mm",  // TYPE: MONEY_MASTER
-  "https://www.betonjayareadymix.com/2019/05/harga-besi-beton-ulir-16-mm.html": "Harga Besi Beton Ulir 16 mm",  // TYPE: MONEY_MASTER
-  "https://www.betonjayareadymix.com/2019/05/harga-besi-beton-ulir-per-batang.html": "Harga Besi Beton Ulir per Batang",  // TYPE: MONEY_MASTER
-  "https://www.betonjayareadymix.com/2019/05/harga-besi-beton-ulir-12-mm-per-batang.html": "Harga Besi Beton Ulir 12 mm per Batang",  // TYPE: MONEY_MASTER
-  "https://www.betonjayareadymix.com/2019/05/besi-beton-ulir.html": "Besi Beton Ulir",  // TYPE: MONEY_MASTER
-  
-  // ============================================================
-  // [MONEY PAGE] - BESI BETON POLOS
-  // ============================================================
-  "https://www.betonjayareadymix.com/2019/05/besi-beton-polos.html": "Besi Beton Polos",  // TYPE: MONEY_MASTER
-  
-  // ============================================================
-  // [MONEY PAGE] - BESI BEHEL
-  // ============================================================
-  "https://www.betonjayareadymix.com/2019/05/besi-behel.html": "Besi Behel",  // TYPE: MONEY_MASTER
-  "https://www.betonjayareadymix.com/2019/05/harga-besi-behel.html": "Harga Besi Behel"  // TYPE: MONEY_MASTER
+// ═════════════════════════════════════════════════════════════════════
+// 📂 PARENT: wiremesh (Money-Master) ➔ Variant 
+// ═════════════════════════════════════════════════════════════════════
+const urlMappingWiremeshFromMoneyMasterToVariant = {
+  //INFORMASI
+  "https://www.betonjayareadymix.com/2019/05/jenis-wiremesh.html": "Jenis Wiremesh",
+  "https://www.betonjayareadymix.com/2019/05/ukuran-wiremesh.html": "Ukuran Wiremesh",
+  "https://www.betonjayareadymix.com/2019/05/perbedaan-wiremesh-dan-besi-beton.html": "Perbedaan Wiremesh dan Besi Beton",
+    "https://www.betonjayareadymix.com/2019/05/wiremesh-untuk-jalan-beton.html": "Wiremesh untuk Jalan Beton",
+  "https://www.betonjayareadymix.com/2019/05/wiremesh-untuk-plat-lantai.html": "Wiremesh untuk Plat Lantai",
+  "https://www.betonjayareadymix.com/2019/05/berat-wiremesh-per-lembar.html": "Berat Wiremesh per Lembar"
+};
+// ═════════════════════════════════════════════════════════════════════
+// 📂 PARENT: harga-wiremesh (Money-Page)
+// ➔ CHILD: Variant (Perbandingan material)
+// ═════════════════════════════════════════════════════════════════════
+const urlMappingHargaWiremeshFromMoneyPageToVariant = {
+  //FOKUS HARGA
+  "https://www.betonjayareadymix.com/2019/05/wiremesh-m6.html": "Wiremesh M6",
+  "https://www.betonjayareadymix.com/2019/05/harga-wiremesh-m8.html": "Harga Wiremesh M8",
+  "https://www.betonjayareadymix.com/2019/05/harga-wiremesh-m10.html": "Harga Wiremesh M10",
+  "https://www.betonjayareadymix.com/2019/05/harga-besi-wiremesh.html": "Harga Besi Wiremesh"
 };
 
-// ============================================================
-// WIREMESH POST - SUB1 & MONEY PAGE
-// Parent: Wiremesh (/p/wiremesh.html)
-// 🧠 SEO NOTE: Harga adalah [MONEY PAGE], edukasi/perbedaan adalah [SUB1]
-// Breadcrumb: Home > Material Konstruksi > Material Struktur Bangunan > Wiremesh > [Nama Post]
-// ============================================================
-
-const urlMappingWiremeshPost = {
-  // ============================================================
-  // [SUB1] - EDUKASI & PERBEDAAN WIREMESH (WAJIB TAMPIL)
-  // ============================================================
-  "https://www.betonjayareadymix.com/2019/05/perbedaan-wiremesh-dan-besi-beton.html": "Perbedaan Wiremesh dan Besi Beton", 
-  "https://www.betonjayareadymix.com/2019/05/wiremesh-untuk-jalan-beton.html": "Wiremesh untuk Jalan Beton", 
-  "https://www.betonjayareadymix.com/2019/05/wiremesh-untuk-plat-lantai.html": "Wiremesh untuk Plat Lantai", 
-  "https://www.betonjayareadymix.com/2019/05/jenis-wiremesh.html": "Jenis Wiremesh", 
-  
-  // ============================================================
-  // [SUB1] - SPESIFIKASI WIREMESH (WAJIB TAMPIL)
-  // ============================================================
-  "https://www.betonjayareadymix.com/2019/05/wiremesh-m6.html": "Wiremesh M6", 
-  "https://www.betonjayareadymix.com/2019/05/berat-wiremesh-per-lembar.html": "Berat Wiremesh per Lembar", 
-  "https://www.betonjayareadymix.com/2019/05/ukuran-wiremesh.html": "Ukuran Wiremesh", 
-  
-  // ============================================================
-  // [MONEY PAGE] - HARGA WIREMESH (WAJIB TAMPIL)
-  // ============================================================
-  "https://www.betonjayareadymix.com/2019/05/harga-wiremesh-m10.html": "Harga Wiremesh M10",  // TYPE: MONEY_MASTER
-  "https://www.betonjayareadymix.com/2019/05/harga-wiremesh-m8.html": "Harga Wiremesh M8",  // TYPE: MONEY_MASTER
-  "https://www.betonjayareadymix.com/2019/05/harga-wiremesh.html": "Harga Wiremesh",  // TYPE: MONEY_MASTER
-  "https://www.betonjayareadymix.com/2019/05/harga-besi-wiremesh.html": "Harga Besi Wiremesh"  // TYPE: MONEY_MASTER
+// ═════════════════════════════════════════════════════════════════════
+// 📂 PARENT: bondex (Money-Master) ➔ Variant
+// ═════════════════════════════════════════════════════════════════════
+const urlMappingBondexFromMoneyMasterToVariant = {
+     "https://www.betonjayareadymix.com/2019/05/perbedaan-bondex-dan-floordeck.html": "Perbedaan Bondex dan Floordeck",
+  "https://www.betonjayareadymix.com/2019/05/ukuran-bondex.html": "Ukuran Bondex",
+  "https://www.betonjayareadymix.com/2019/05/bondex-galvanis.html": "Bondex Galvanis",
+  "https://www.betonjayareadymix.com/2019/05/bondex-untuk-dak-beton.html": "Bondex untuk Dak Beton",
+  "https://www.betonjayareadymix.com/2019/05/bondex-untuk-plat-lantai.html": "Bondex untuk Plat Lantai",
+  "https://www.betonjayareadymix.com/2019/05/berat-bondex.html": "Berat Bondex",
+  "https://www.betonjayareadymix.com/2019/05/tebal-bondex.html": "Tebal Bondex"
+};
+// ═════════════════════════════════════════════════════════════════════
+// 📂 PARENT: harga-bondex (Money-Page)
+// ➔ CHILD: Variant (Perbandingan material)
+// ═════════════════════════════════════════════════════════════════════
+const urlMappingHargaBondexFromMoneyPageToVariant = {
+  "https://www.betonjayareadymix.com/2019/05/harga-bondex-per-meter.html": "Harga Bondex per Meter",
+  "https://www.betonjayareadymix.com/2019/05/harga-bondex-per-lembar.html": "Harga Bondex per Lembar"
 };
 
-// ============================================================
-// BONDEX POST - SUB1 & MONEY PAGE
-// Parent: Bondex (/p/bondex.html)
-// 🧠 SEO NOTE: Harga adalah [MONEY PAGE], edukasi/perbedaan adalah [SUB1]
-// Breadcrumb: Home > Material Konstruksi > Material Struktur Bangunan > Bondex > [Nama Post]
-// ============================================================
-
-const urlMappingBondexPost = {
-  // ============================================================
-  // [SUB1] - EDUKASI & PERBEDAAN BONDEX (WAJIB TAMPIL)
-  // ============================================================
-  "https://www.betonjayareadymix.com/2019/05/bondex-galvanis.html": "Bondex Galvanis", 
-  "https://www.betonjayareadymix.com/2019/05/perbedaan-bondex-dan-floordeck.html": "Perbedaan Bondex dan Floordeck", 
-  "https://www.betonjayareadymix.com/2019/05/bondex-untuk-dak-beton.html": "Bondex untuk Dak Beton", 
-  "https://www.betonjayareadymix.com/2019/05/bondex-untuk-plat-lantai.html": "Bondex untuk Plat Lantai", 
-  
-  // ============================================================
-  // [SUB1] - SPESIFIKASI BONDEX (WAJIB TAMPIL)
-  // ============================================================
-  "https://www.betonjayareadymix.com/2019/05/berat-bondex.html": "Berat Bondex", 
-  "https://www.betonjayareadymix.com/2019/05/tebal-bondex.html": "Tebal Bondex", 
-  "https://www.betonjayareadymix.com/2019/05/ukuran-bondex.html": "Ukuran Bondex", 
-  
-  // ============================================================
-  // [MONEY PAGE] - HARGA BONDEX (WAJIB TAMPIL)
-  // ============================================================
-  "https://www.betonjayareadymix.com/2019/05/harga-bondex-per-meter.html": "Harga Bondex per Meter",  // TYPE: MONEY_MASTER
-  "https://www.betonjayareadymix.com/2019/05/harga-bondex-per-lembar.html": "Harga Bondex per Lembar",  // TYPE: MONEY_MASTER
-  "https://www.betonjayareadymix.com/2019/05/harga-bondex.html": "Harga Bondex"  // TYPE: MONEY_MASTER
+// ═════════════════════════════════════════════════════════════════════
+// 📂 PARENT: besi-beton (Money-Master) ➔ Variant
+// ═════════════════════════════════════════════════════════════════════
+const urlMappingBesiBetonFromMoneyMasterToVariant = {
+  //STRATEGI PAKAI FOKUS INFORMASI
+  "https://www.betonjayareadymix.com/2019/05/besi-beton-ulir.html": "Besi Beton Ulir",
+  "https://www.betonjayareadymix.com/2019/05/besi-beton-polos.html": "Besi Beton Polos",
+  "https://www.betonjayareadymix.com/2019/05/besi-behel.html": "Besi Behel"
+};
+const urlMappingHargaBesiBetonFromMoneyPageToVariant = {
+    //STRATEGI PAKAI FOKUS HARGA SEMUA
+  "https://www.betonjayareadymix.com/2019/05/harga-besi-behel.html": "Harga Besi Behel",
+  "https://www.betonjayareadymix.com/2019/05/harga-besi-beton-per-kg.html": "Harga Besi Beton per Kg",
+  "https://www.betonjayareadymix.com/2019/05/harga-besi-beton-10mm.html": "Harga Besi Beton 10mm",
+  "https://www.betonjayareadymix.com/2019/05/harga-besi-beton-12mm.html": "Harga Besi Beton 12mm",
+  "https://www.betonjayareadymix.com/2019/05/harga-besi-beton-ulir-10-mm.html": "Harga Besi Beton Ulir 10 mm",
+  "https://www.betonjayareadymix.com/2019/05/harga-besi-beton-ulir-12-mm.html": "Harga Besi Beton Ulir 12 mm",
+  "https://www.betonjayareadymix.com/2019/05/harga-besi-beton-ulir-13-mm.html": "Harga Besi Beton Ulir 13 mm",
+  "https://www.betonjayareadymix.com/2019/05/harga-besi-beton-ulir-16-mm.html": "Harga Besi Beton Ulir 16 mm",
+  "https://www.betonjayareadymix.com/2019/05/harga-besi-beton-12mm-per-batang.html": "Harga Besi Beton 12mm per Batang",
+  "https://www.betonjayareadymix.com/2019/05/harga-besi-beton-ulir-per-batang.html": "Harga Besi Beton Ulir per Batang",
+  "https://www.betonjayareadymix.com/2019/05/harga-besi-beton-ulir-12-mm-per-batang.html": "Harga Besi Beton Ulir 12 mm per Batang",
+  "https://www.betonjayareadymix.com/2019/05/harga-besi-beton-ulir-per-kg.html": "Harga Besi Beton Ulir per Kg"
+};
+// ═════════════════════════════════════════════════════════════════════
+// 📂 PARENT: besi-beton (Money-Master) ➔ Money-Child
+// ═════════════════════════════════════════════════════════════════════
+const urlMappingHargaBesiBetonFromMoneyPageToMoneyChild = {
+  "https://www.betonjayareadymix.com/2019/05/harga-besi-beton-garut.html": "Harga Besi Beton Garut",
+  "https://www.betonjayareadymix.com/2019/05/harga-besi-beton-bandung.html": "Harga Besi Beton Bandung",
+  "https://www.betonjayareadymix.com/2019/05/harga-besi-beton-karawang.html": "Harga Besi Beton Karawang",
+  "https://www.betonjayareadymix.com/2019/05/harga-besi-beton-bekasi.html": "Harga Besi Beton Bekasi",
+  "https://www.betonjayareadymix.com/2019/05/harga-besi-beton-tangerang.html": "Harga Besi Beton Tangerang",
+  "https://www.betonjayareadymix.com/2019/05/harga-besi-beton-depok.html": "Harga Besi Beton Depok",
+  "https://www.betonjayareadymix.com/2019/05/harga-besi-beton-bogor.html": "Harga Besi Beton Bogor",
+  "https://www.betonjayareadymix.com/2019/05/harga-besi-beton-jakarta.html": "Harga Besi Beton Jakarta"
 };
 
-// ============================================================
-// 🔴 URL YANG PERLU DIPERBAIKI
-// ============================================================
+// ═════════════════════════════════════════════════════════════════════
+// 📂 PARENT: bekisting (Money-Master) ➔ Variant
+// ═════════════════════════════════════════════════════════════════════
+const urlMappingBekistingFromMoneyMasterToVariant = {
+  //FOKUS INFORMASI
+  "https://www.betonjayareadymix.com/2019/05/perbandingan-bekisting-baja-vs-kayu.html": "Perbandingan Bekisting Baja vs Kayu",
+  "https://www.betonjayareadymix.com/2019/05/ukuran-bekisting-kayu.html": "Ukuran Bekisting Kayu",
+  "https://www.betonjayareadymix.com/2019/05/bekisting-baja.html": "Bekisting Baja",
+  "https://www.betonjayareadymix.com/2019/05/bekisting-kayu.html": "Bekisting Kayu"
+  };
 
-/*
-| URL | Masalah | Solusi |
-|-----|---------|--------|
-| /2019/04/distributor-besi-bangunan-terlengkap.html | 404 (tidak ditemukan) | Buat konten atau redirect ke /2019/04/harga-besi-bangunan.html |
+// ═════════════════════════════════════════════════════════════════════
+// 📂 PARENT: harga-bekisting (Money-Page)
+// ➔ CHILD: Variant (Perbandingan tipe)
+// ═════════════════════════════════════════════════════════════════════
+const urlMappingHargaBekistingFromMoneyPageToVariant = {
+  "https://www.betonjayareadymix.com/2019/05/harga-bekisting-baja.html": "Harga Bekisting Baja",
+  "https://www.betonjayareadymix.com/2019/05/harga-bekisting-kayu.html": "Harga Bekisting Kayu",
+  //fokuskan harga
+  "https://www.betonjayareadymix.com/2019/05/bekisting-panel.html": "Bekisting Panel",
+  "https://www.betonjayareadymix.com/2019/05/bekisting-modular.html": "Bekisting Modular",
+  "https://www.betonjayareadymix.com/2019/05/bekisting-plastik.html": "Bekisting Plastik",
+  "https://www.betonjayareadymix.com/2019/05/bekisting-aluminum.html": "Bekisting Aluminum",
+  "https://www.betonjayareadymix.com/2019/05/bekisting-dak-beton.html": "Bekisting Dak Beton",
+  "https://www.betonjayareadymix.com/2019/05/bekisting-kolom.html": "Bekisting Kolom",
+  "https://www.betonjayareadymix.com/2019/05/bekisting-sloof.html": "Bekisting Sloof",
+  "https://www.betonjayareadymix.com/2019/05/bekisting-beton-pracetak.html": "Bekisting Beton Pracetak",
+  "https://www.betonjayareadymix.com/2019/05/bekisting-beton-ready-mix.html": "Bekisting Beton Ready Mix",
+  "https://www.betonjayareadymix.com/2019/05/bekisting-baja-ringan.html": "Bekisting Baja Ringan",
+  "https://www.betonjayareadymix.com/2019/05/bekisting-baja-modular.html": "Bekisting Baja Modular",
+  "https://www.betonjayareadymix.com/2019/05/bekisting-baja-dak.html": "Bekisting Baja Dak",
+  "https://www.betonjayareadymix.com/2019/05/bekisting-baja-kolom.html": "Bekisting Baja Kolom",
+  "https://www.betonjayareadymix.com/2019/05/bekisting-baja-sloof.html": "Bekisting Baja Sloof",
+  "https://www.betonjayareadymix.com/2019/05/bekisting-baja-ring-balok.html": "Bekisting Baja Ring Balok",
+  "https://www.betonjayareadymix.com/2019/05/bekisting-baja-pracetak.html": "Bekisting Baja Pracetak",
+  "https://www.betonjayareadymix.com/2019/05/bekisting-baja-untuk-jalan-beton.html": "Bekisting Baja untuk Jalan Beton",
+  "https://www.betonjayareadymix.com/2019/05/bekisting-baja-galvanis.html": "Bekisting Baja Galvanis",
+  "https://www.betonjayareadymix.com/2019/05/bekisting-kayu-untuk-dak-beton.html": "Bekisting Kayu untuk Dak Beton",
+  "https://www.betonjayareadymix.com/2019/05/bekisting-kayu-untuk-kolom.html": "Bekisting Kayu untuk Kolom",
+  "https://www.betonjayareadymix.com/2019/05/bekisting-kayu-untuk-sloof.html": "Bekisting Kayu untuk Sloof",
+  "https://www.betonjayareadymix.com/2019/05/bekisting-kayu--ring-balok.html": "Bekisting Kayu Ring Balok",
+  "https://www.betonjayareadymix.com/2019/05/tebal-bekisting-kayu.html": "Tebal Bekisting Kayu",
+  "https://www.betonjayareadymix.com/2019/05/bekisting-kayu-untuk-jalan-beton.html": "Bekisting Kayu untuk Jalan Beton",
+  "https://www.betonjayareadymix.com/2019/05/bekisting-kayu-laminasi.html": "Bekisting Kayu Laminasi",
+  "https://www.betonjayareadymix.com/2019/05/bekisting-ring-balok.html": "Bekisting Ring Balok"
 
-📌 CATATAN: URL di atas tidak dimasukkan ke const karena mengembalikan status 404.
-*/
-// ============================================================
-// BESI BETON ULIR POST - KOSONG (PERLU DIBUAT)
-// Parent: Besi Beton Ulir (/p/besi-beton-ulir.html)
-// 🧠 SEO NOTE: Const ini kosong. Jika diperlukan, tambahkan URL post untuk besi beton ulir.
-// ============================================================
-
-const urlMappingBesiBetonUlirPost = {
-  // ============================================================
-  // [MONEY PAGE] - HARGA PER BATANG (TRANSACTIONAL)
-  // 🧠 TYPE: MONEY_MASTER
-  // Breadcrumb: Home > Material Konstruksi > Material Struktur Bangunan > Besi Beton Ulir > Harga Besi Beton Ulir per Batang
-  // ============================================================
-  // "https://www.betonjayareadymix.com/2019/05/harga-besi-beton-ulir-per-batang.html": "Harga Besi Beton Ulir per Batang",  // TYPE: MONEY_MASTER
-  
-  // ============================================================
-  // [MONEY PAGE] - DAFTAR HARGA LENGKAP (TRANSACTIONAL)
-  // 🧠 TYPE: MONEY_MASTER
-  // Breadcrumb: Home > Material Konstruksi > Material Struktur Bangunan > Besi Beton Ulir > Daftar Harga Besi Beton Ulir
-  // ============================================================
-  // "https://www.betonjayareadymix.com/2019/05/daftar-harga-besi-beton-ulir.html": "Daftar Harga Besi Beton Ulir",  // TYPE: MONEY_MASTER
-  
-  // ============================================================
-  // [SUB1] - SPESIFIKASI SNI (EDUKASI)
-  // 🧠 TYPE: SUB1
-  // Breadcrumb: Home > Material Konstruksi > Material Struktur Bangunan > Besi Beton Ulir > Besi Beton Ulir SNI
-  // ============================================================
-  // "https://www.betonjayareadymix.com/2019/05/besi-beton-ulir-sni.html": "Besi Beton Ulir SNI" 
+};
+// ═════════════════════════════════════════════════════════════════════
+// 📂 PARENT: scaffolding (Money-Master) ➔ Variant
+// ═════════════════════════════════════════════════════════════════════
+const urlMappingScaffoldingFromMoneyMasterToVariant = {
+  "https://www.betonjayareadymix.com/2019/05/ukuran-scaffolding.html": "Ukuran Scaffolding"
 };
 
-// ============================================================
-// BESI BETON POLOS POST - KOSONG (PERLU DIBUAT)
-// Parent: Besi Beton Polos (/p/besi-beton-polos.html)
-// 🧠 SEO NOTE: Const ini kosong. Jika diperlukan, tambahkan URL post untuk besi beton polos.
-// ============================================================
-
-const urlMappingBesiBetonPolosPost = {
-  // ============================================================
-  // [MONEY PAGE] - HARGA PER BATANG (TRANSACTIONAL)
-  // 🧠 TYPE: MONEY_MASTER
-  // Breadcrumb: Home > Material Konstruksi > Material Struktur Bangunan > Besi Beton Polos > Harga Besi Beton Polos per Batang
-  // ============================================================
-  // "https://www.betonjayareadymix.com/2019/05/harga-besi-beton-polos-per-batang.html": "Harga Besi Beton Polos per Batang",  // TYPE: MONEY_MASTER
-  
-  // ============================================================
-  // [MONEY PAGE] - DAFTAR HARGA LENGKAP (TRANSACTIONAL)
-  // 🧠 TYPE: MONEY_MASTER
-  // Breadcrumb: Home > Material Konstruksi > Material Struktur Bangunan > Besi Beton Polos > Daftar Harga Besi Beton Polos
-  // ============================================================
-  // "https://www.betonjayareadymix.com/2019/05/daftar-harga-besi-beton-polos.html": "Daftar Harga Besi Beton Polos"  // TYPE: MONEY_MASTER
+const urlMappingHargaScaffoldingFromMoneyPageToVariant = {
+  "https://www.betonjayareadymix.com/2019/05/scaffolding-pipa.html": "Scaffolding Pipa",
+  "https://www.betonjayareadymix.com/2019/05/scaffolding-baja.html": "Scaffolding Baja",
+  "https://www.betonjayareadymix.com/2019/05/scaffolding-frame.html": "Scaffolding Frame",
+  "https://www.betonjayareadymix.com/2019/05/scaffolding-andang.html": "Scaffolding Andang",
+  "https://www.betonjayareadymix.com/2019/05/scaffolding-ringlock.html": "Scaffolding Ringlock",
+  "https://www.betonjayareadymix.com/2019/05/scaffolding-cuplock.html": "Scaffolding Cuplock",
+  "https://www.betonjayareadymix.com/2019/05/scaffolding-galvanis.html": "Scaffolding Galvanis",
+  "https://www.betonjayareadymix.com/2019/05/scaffolding-modular.html": "Scaffolding Modular"
 };
-
-// ============================================================
-// BEKISTING BAJA POST - SUB1 (EDUKASI) & MONEY PAGE (HARGA)
-// Parent: Bekisting Baja (/p/bekisting-baja.html)
-// 🧠 SEO NOTE: Harga adalah [MONEY PAGE], jenis/edukasi adalah [SUB1]
-// Breadcrumb: Home > Material Konstruksi > Material Struktur Bangunan > Bekisting Baja > [Nama Post]
-// ============================================================
-
-const urlMappingBekistingBajaPost = {
-  // ============================================================
-  // [MONEY PAGE] - HARGA BEKISTING BAJA
-  // 🧠 TYPE: MONEY_MASTER (WAJIB tampil di breadcrumb)
-  // ============================================================
-  "https://www.betonjayareadymix.com/2019/05/harga-bekisting-baja.html": "Harga Bekisting Baja",  // TYPE: MONEY_MASTER
-  
-  // ============================================================
-  // [SUB1] - JENIS & APLIKASI BEKISTING BAJA (INFORMASIONAL)
-  // 🧠 TYPE: SUB1 (WAJIB tampil di breadcrumb karena edukasi)
-  // ============================================================
-  "https://www.betonjayareadymix.com/2019/05/bekisting-baja-ringan.html": "Bekisting Baja Ringan", 
-  "https://www.betonjayareadymix.com/2019/05/bekisting-baja-modular.html": "Bekisting Baja Modular", 
-  "https://www.betonjayareadymix.com/2019/05/bekisting-baja-dak.html": "Bekisting Baja Dak", 
-  "https://www.betonjayareadymix.com/2019/05/bekisting-baja-kolom.html": "Bekisting Baja Kolom", 
-  "https://www.betonjayareadymix.com/2019/05/bekisting-baja-sloof.html": "Bekisting Baja Sloof", 
-  "https://www.betonjayareadymix.com/2019/05/bekisting-baja-ring-balok.html": "Bekisting Baja Ring Balok", 
-  "https://www.betonjayareadymix.com/2019/05/bekisting-baja-pracetak.html": "Bekisting Baja Pracetak", 
-  
-  // ============================================================
-  // [SUB1] - PERBANDINGAN & APLIKASI KHUSUS
-  // 🧠 TYPE: SUB1 (WAJIB tampil di breadcrumb karena edukasi)
-  // ============================================================
-  "https://www.betonjayareadymix.com/2019/05/perbandingan-bekisting-baja-vs-kayu.html": "Perbandingan Bekisting Baja vs Kayu", 
-  "https://www.betonjayareadymix.com/2019/05/bekisting-baja-untuk-jalan-beton.html": "Bekisting Baja untuk Jalan Beton", 
-  "https://www.betonjayareadymix.com/2019/05/bekisting-baja-galvanis.html": "Bekisting Baja Galvanis" 
-};
-
-// ============================================================
-// BEKISTING KAYU POST - SUB1 (EDUKASI) & MONEY PAGE (HARGA)
-// Parent: Bekisting Kayu (/p/bekisting-kayu.html)
-// 🧠 SEO NOTE: Harga adalah [MONEY PAGE], edukasi/spesifikasi adalah [SUB1]
-// Breadcrumb: Home > Material Konstruksi > Material Struktur Bangunan > Bekisting Kayu > [Nama Post]
-// ============================================================
-
-const urlMappingBekistingKayuPost = {
-  // ============================================================
-  // [MONEY PAGE] - HARGA BEKISTING KAYU
-  // 🧠 TYPE: MONEY_MASTER (WAJIB tampil di breadcrumb)
-  // ============================================================
-  "https://www.betonjayareadymix.com/2019/05/harga-bekisting-kayu.html": "Harga Bekisting Kayu",  // TYPE: MONEY_MASTER
-  
-  // ============================================================
-  // [SUB1] - APLIKASI & SPESIFIKASI BEKISTING KAYU
-  // 🧠 TYPE: SUB1 (WAJIB tampil di breadcrumb karena edukasi)
-  // ============================================================
-  "https://www.betonjayareadymix.com/2019/05/bekisting-kayu-untuk-dak-beton.html": "Bekisting Kayu untuk Dak Beton", 
-  "https://www.betonjayareadymix.com/2019/05/bekisting-kayu-untuk-kolom.html": "Bekisting Kayu untuk Kolom", 
-  "https://www.betonjayareadymix.com/2019/05/bekisting-kayu-untuk-sloof.html": "Bekisting Kayu untuk Sloof", 
-  "https://www.betonjayareadymix.com/2019/05/bekisting-kayu--ring-balok.html": "Bekisting Kayu untuk Ring Balok", 
-  "https://www.betonjayareadymix.com/2019/05/ukuran-bekisting-kayu.html": "Ukuran Bekisting Kayu", 
-  "https://www.betonjayareadymix.com/2019/05/tebal-bekisting-kayu.html": "Tebal Bekisting Kayu", 
-  "https://www.betonjayareadymix.com/2019/05/bekisting-kayu-untuk-jalan-beton.html": "Bekisting Kayu untuk Jalan Beton", 
-  "https://www.betonjayareadymix.com/2019/05/bekisting-kayu-laminasi.html": "Bekisting Kayu Laminasi" 
-};
-
-// ============================================================
-// SCAFFOLDING POST - SUB1 (EDUKASI) & MONEY PAGE (HARGA)
-// Parent: Scaffolding (/p/scaffolding.html)
-// 🧠 SEO NOTE: Harga adalah [MONEY PAGE], jenis/ukuran adalah [SUB1]
-// Breadcrumb: Home > Material Konstruksi > Material Struktur Bangunan > Scaffolding > [Nama Post]
-// ============================================================
-
-const urlMappingScaffoldingPost = {
-  // ============================================================
-  // [MONEY PAGE] - HARGA SCAFFOLDING
-  // 🧠 TYPE: MONEY_MASTER (WAJIB tampil di breadcrumb)
-  // ============================================================
-  "https://www.betonjayareadymix.com/2019/05/harga-scaffolding.html": "Harga Scaffolding Terbaru",  // TYPE: MONEY_MASTER
-  
-  // ============================================================
-  // [SUB1] - JENIS SCAFFOLDING
-  // 🧠 TYPE: SUB1 (WAJIB tampil di breadcrumb karena edukasi)
-  // ============================================================
-  "https://www.betonjayareadymix.com/2019/05/scaffolding-frame.html": "Scaffolding Frame", 
-  "https://www.betonjayareadymix.com/2019/05/scaffolding-andang.html": "Scaffolding Andang", 
-  "https://www.betonjayareadymix.com/2019/05/scaffolding-pipa.html": "Scaffolding Pipa", 
-  "https://www.betonjayareadymix.com/2019/05/scaffolding-ringlock.html": "Scaffolding Ringlock", 
-  "https://www.betonjayareadymix.com/2019/05/scaffolding-cuplock.html": "Scaffolding Cuplock", 
-  "https://www.betonjayareadymix.com/2019/05/scaffolding-galvanis.html": "Scaffolding Galvanis", 
-  "https://www.betonjayareadymix.com/2019/05/scaffolding-baja.html": "Scaffolding Baja", 
-  "https://www.betonjayareadymix.com/2019/05/scaffolding-modular.html": "Scaffolding Modular", 
-  
-  // ============================================================
-  // [SUB1] - SPESIFIKASI SCAFFOLDING
-  // 🧠 TYPE: SUB1 (WAJIB tampil di breadcrumb karena edukasi)
-  // ============================================================
-  "https://www.betonjayareadymix.com/2019/05/ukuran-scaffolding.html": "Ukuran Scaffolding Standar Proyek" 
-};
-
 // ============================================================
 // PEREKAT BETON EPOXY POST - KOSONG (PERLU DIBUAT)
 // Parent: Perekat Beton Epoxy (/p/perekat-beton-epoxy.html)
@@ -1623,26 +1414,11 @@ const urlMappingPerekatBetonEpoxyPost = {
   // "https://www.betonjayareadymix.com/2019/05/cara-aplikasi-epoxy-beton.html": "Cara Aplikasi Epoxy Beton" 
 };
 
-// ============================================================
-// MORTAR STRUKTURAL POST - KOSONG (PERLU DIBUAT)
-// Parent: Mortar Struktural (/p/mortar-struktural.html)
-// 🧠 SEO NOTE: Const ini kosong. Jika diperlukan, tambahkan URL post untuk mortar struktural.
-// ============================================================
-
-const urlMappingMortarStrukturalPost = {
-  // ============================================================
-  // [MONEY PAGE] - HARGA MORTAR STRUKTURAL
-  // 🧠 TYPE: MONEY_MASTER
-  // Breadcrumb: Home > Material Konstruksi > Material Struktur Bangunan > Mortar Struktural > Harga Mortar Struktural
-  // ============================================================
-  // "https://www.betonjayareadymix.com/2019/05/harga-mortar-struktural.html": "Harga Mortar Struktural",  // TYPE: MONEY_MASTER
-  
-  // ============================================================
-  // [SUB1] - JENIS MORTAR STRUKTURAL (EDUKASI)
-  // 🧠 TYPE: SUB1
-  // Breadcrumb: Home > Material Konstruksi > Material Struktur Bangunan > Mortar Struktural > Jenis Mortar Struktural
-  // ============================================================
-  // "https://www.betonjayareadymix.com/2019/05/jenis-mortar-struktural.html": "Jenis Mortar Struktural" 
+// ═════════════════════════════════════════════════════════════════════
+// 📂 PARENT: mortar-struktural (Money-Master) ➔ Variant
+// ═════════════════════════════════════════════════════════════════════
+const urlMappingMortarStrukturalFromMoneyMasterToVariant = {
+  "https://www.betonjayareadymix.com/p/perekat-beton-epoxy.html": "Perekat Beton Epoxy"
 };
 
 // ============================================================
@@ -1708,21 +1484,34 @@ const urlMappingSemenPutihPost = {
 
         urlMappingSemenPortlandPost,
         urlMappingSemenInstanPost,
-        urlMappingBesiBangunanPost,
-        urlMappingBajaKonvensionalPost,
-        urlMappingBajaRinganStrukturPost,
-        urlMappingBekistingPost,
-        urlMappingAluminiumPost,
-        urlMappingBajaTulanganPost,
-        urlMappingWiremeshPost,
-        urlMappingBondexPost,
-        urlMappingBesiBetonUlirPost,
-        urlMappingBesiBetonPolosPost,
-        urlMappingBekistingBajaPost,
-        urlMappingBekistingKayuPost,
-        urlMappingScaffoldingPost,
+        urlMappingBesiBangunanFromMoneyMasterToVariant,
+        urlMappingBesiBangunanFromMoneyMasterToMoneyChild,
+      
+        urlMappingBajaRinganFromMoneyMasterToVariant,
+        urlMappingHargaBajaRinganFromMoneyPageToVariant,
+        urlMappingHargaBajaRinganFromMoneyPageToMoneyChild,
+      
+        urlMappingAluminiumFromMoneyMasterToVariant,
+        urlMappingHargaAluminiumFromMoneyPageToVariant,
+      
+        urlMappingWiremeshFromMoneyMasterToVariant,
+        urlMappingHargaWiremeshFromMoneyPageToVariant,
+      
+        urlMappingBondexFromMoneyMasterToVariant,
+      urlMappingHargaBondexFromMoneyPageToVariant,
+      
+        urlMappingBesiBetonFromMoneyMasterToVariant,
+       urlMappingHargaBesiBetonFromMoneyPageToVariant,
+        urlMappingHargaBesiBetonFromMoneyPageToMoneyChild,
+    
+        urlMappingBekistingFromMoneyMasterToVariant,
+        urlMappingHargaBekistingFromMoneyPageToVariant,
+      
+        urlMappingScaffoldingFromMoneyMasterToVariant,
+        urlMappingHargaScaffoldingFromMoneyPageToVariant,
+      
         urlMappingPerekatBetonEpoxyPost,
-        urlMappingMortarStrukturalPost,
+        urlMappingMortarStrukturalFromMoneyMasterToVariant,
         urlMappingSemenPutihPost
     ];
 
@@ -1910,96 +1699,122 @@ function initMaterialStrukturPost() {
     }
 
     // ═══════════════════════════════════════════════════════
-    // [BLOK 10] SUB PILLAR — BESI BANGUNAN
+    // [BLOK 10] BESI BANGUNAN
     // ═══════════════════════════════════════════════════════
-    if (urlMappingBesiBangunanPost[cleanUrl]) {
+    if (urlMappingBesiBangunanFromMoneyMasterToVariant[cleanUrl]) {
         generateBreadcrumbShared(
-            urlMappingBesiBangunanPost,
+            urlMappingBesiBangunanFromMoneyMasterToVariant,
             cleanUrl,
             [
-                { name: 'Material Konstruksi', url: 'https://www.betonjayareadymix.com/p/material-konstruksi.html' },
-                { name: 'Material Struktur Bangunan', url: 'https://www.betonjayareadymix.com/p/material-struktur-bangunan.html' },
+                 { name: 'Material Konstruksi', url: 'https://www.betonjayareadymix.com/p/material-konstruksi.html' },
+                { name: 'Daftar Material Struktur Bangunan', url: 'https://www.betonjayareadymix.com/p/daftar-material-struktur-bangunan.html' },
+                { name: 'Perbandingan Material Struktur Bangunan', url: 'https://www.betonjayareadymix.com/p/perbandingan-material-struktur-bangunan.html' },
+                { name: 'Besi Bangunan', url: 'https://www.betonjayareadymix.com/p/besi-bangunan.html' }
+            ],
+            'MATERIAL_KONSTRUKSI'
+        );
+    }
+   if (urlMappingBesiBangunanFromMoneyMasterToMoneyChild[cleanUrl]) {
+        generateBreadcrumbShared(
+            urlMappingBesiBangunanFromMoneyMasterToMoneyChild,
+            cleanUrl,
+            [
+                 { name: 'Material Konstruksi', url: 'https://www.betonjayareadymix.com/p/material-konstruksi.html' },
+                { name: 'Daftar Material Struktur Bangunan', url: 'https://www.betonjayareadymix.com/p/daftar-material-struktur-bangunan.html' },
+                { name: 'Perbandingan Material Struktur Bangunan', url: 'https://www.betonjayareadymix.com/p/perbandingan-material-struktur-bangunan.html' },
                 { name: 'Besi Bangunan', url: 'https://www.betonjayareadymix.com/p/besi-bangunan.html' }
             ],
             'MATERIAL_KONSTRUKSI'
         );
     }
 
+    
     // ═══════════════════════════════════════════════════════
-    // [BLOK 11] SUB PILLAR — BAJA KONVENSIONAL
+    // [BLOK 12] BAJA RINGAN
     // ═══════════════════════════════════════════════════════
-    if (urlMappingBajaKonvensionalPost[cleanUrl]) {
+    if (urlMappingBajaRinganFromMoneyMasterToVariant[cleanUrl]) {
         generateBreadcrumbShared(
-            urlMappingBajaKonvensionalPost,
+            urlMappingBajaRinganFromMoneyMasterToVariant,
             cleanUrl,
             [
                 { name: 'Material Konstruksi', url: 'https://www.betonjayareadymix.com/p/material-konstruksi.html' },
-                { name: 'Material Struktur Bangunan', url: 'https://www.betonjayareadymix.com/p/material-struktur-bangunan.html' },
-                { name: 'Baja Konvensional', url: 'https://www.betonjayareadymix.com/p/baja-konvensional.html' }
+                { name: 'Daftar Material Struktur Bangunan', url: 'https://www.betonjayareadymix.com/p/daftar-material-struktur-bangunan.html' },
+                { name: 'Perbandingan Material Struktur Bangunan', url: 'https://www.betonjayareadymix.com/p/perbandingan-material-struktur-bangunan.html' },
+                { name: 'Baja Ringan', url: 'https://www.betonjayareadymix.com/p/baja-ringan.html' }
             ],
             'MATERIAL_KONSTRUKSI'
         );
     }
-
-    // ═══════════════════════════════════════════════════════
-    // [BLOK 12] SUB PILLAR — BAJA RINGAN STRUKTUR
-    // ═══════════════════════════════════════════════════════
-    if (urlMappingBajaRinganStrukturPost[cleanUrl]) {
+   if (urlMappingHargaBajaRinganFromMoneyPageToVariant[cleanUrl]) {
         generateBreadcrumbShared(
-            urlMappingBajaRinganStrukturPost,
+            urlMappingHargaBajaRinganFromMoneyPageToVariant,
             cleanUrl,
             [
                 { name: 'Material Konstruksi', url: 'https://www.betonjayareadymix.com/p/material-konstruksi.html' },
-                { name: 'Material Struktur Bangunan', url: 'https://www.betonjayareadymix.com/p/material-struktur-bangunan.html' },
-                { name: 'Baja Ringan Struktur', url: 'https://www.betonjayareadymix.com/p/baja-ringan-struktur.html' }
+                { name: 'Daftar Material Struktur Bangunan', url: 'https://www.betonjayareadymix.com/p/daftar-material-struktur-bangunan.html' },
+                { name: 'Perbandingan Material Struktur Bangunan', url: 'https://www.betonjayareadymix.com/p/perbandingan-material-struktur-bangunan.html' },
+                { name: 'Baja Ringan', url: 'https://www.betonjayareadymix.com/p/baja-ringan.html' },
+                { name: 'Harga Baja Ringan', url: 'https://www.betonjayareadymix.com/p/harga-baja-ringan.html' }
             ],
             'MATERIAL_KONSTRUKSI'
         );
     }
-
-    // ═══════════════════════════════════════════════════════
-    // [BLOK 13] SUB PILLAR — BAJA TULANGAN
-    // ═══════════════════════════════════════════════════════
-    if (urlMappingBajaTulanganPost[cleanUrl]) {
+    if (urlMappingHargaBajaRinganFromMoneyPageToMoneyChild[cleanUrl]) {
         generateBreadcrumbShared(
-            urlMappingBajaTulanganPost,
+            urlMappingHargaBajaRinganFromMoneyPageToMoneyChild,
             cleanUrl,
             [
                 { name: 'Material Konstruksi', url: 'https://www.betonjayareadymix.com/p/material-konstruksi.html' },
-                { name: 'Material Struktur Bangunan', url: 'https://www.betonjayareadymix.com/p/material-struktur-bangunan.html' },
-                { name: 'Baja Tulangan', url: 'https://www.betonjayareadymix.com/p/baja-tulangan.html' }
+                { name: 'Daftar Material Struktur Bangunan', url: 'https://www.betonjayareadymix.com/p/daftar-material-struktur-bangunan.html' },
+                { name: 'Perbandingan Material Struktur Bangunan', url: 'https://www.betonjayareadymix.com/p/perbandingan-material-struktur-bangunan.html' },
+                { name: 'Baja Ringan', url: 'https://www.betonjayareadymix.com/p/baja-ringan.html' },
+                { name: 'Harga Baja Ringan', url: 'https://www.betonjayareadymix.com/p/harga-baja-ringan.html' }
             ],
             'MATERIAL_KONSTRUKSI'
         );
     }
-
+   
     // ═══════════════════════════════════════════════════════
     // [BLOK 14] SUB PILLAR — BESI BETON ULIR
     // ═══════════════════════════════════════════════════════
-    if (urlMappingBesiBetonUlirPost[cleanUrl]) {
+    if (urlMappingBesiBetonFromMoneyMasterToVariant[cleanUrl]) {
         generateBreadcrumbShared(
-            urlMappingBesiBetonUlirPost,
+            urlMappingBesiBetonFromMoneyMasterToVariant,
             cleanUrl,
             [
                 { name: 'Material Konstruksi', url: 'https://www.betonjayareadymix.com/p/material-konstruksi.html' },
-                { name: 'Material Struktur Bangunan', url: 'https://www.betonjayareadymix.com/p/material-struktur-bangunan.html' },
-                { name: 'Besi Beton Ulir', url: 'https://www.betonjayareadymix.com/p/besi-beton-ulir.html' }
+                { name: 'Daftar Material Struktur Bangunan', url: 'https://www.betonjayareadymix.com/p/daftar-material-struktur-bangunan.html' },
+                { name: 'Perbandingan Material Struktur Bangunan', url: 'https://www.betonjayareadymix.com/p/perbandingan-material-struktur-bangunan.html' },
+                { name: 'Besi Beton', url: 'https://www.betonjayareadymix.com/p/besi-beton.html' }
+            ],
+            'MATERIAL_KONSTRUKSI'
+        );
+    }
+    if (urlMappingHargaBesiBetonFromMoneyPageToVariant[cleanUrl]) {
+        generateBreadcrumbShared(
+            urlMappingHargaBesiBetonFromMoneyPageToVariant,
+            cleanUrl,
+            [
+                { name: 'Material Konstruksi', url: 'https://www.betonjayareadymix.com/p/material-konstruksi.html' },
+                { name: 'Daftar Material Struktur Bangunan', url: 'https://www.betonjayareadymix.com/p/daftar-material-struktur-bangunan.html' },
+                { name: 'Perbandingan Material Struktur Bangunan', url: 'https://www.betonjayareadymix.com/p/perbandingan-material-struktur-bangunan.html' },
+                { name: 'Besi Beton', url: 'https://www.betonjayareadymix.com/p/besi-beton.html' },
+                { name: 'Harga Besi Beton', url: 'https://www.betonjayareadymix.com/p/harga-besi-beton.html' }
             ],
             'MATERIAL_KONSTRUKSI'
         );
     }
 
-    // ═══════════════════════════════════════════════════════
-    // [BLOK 15] SUB PILLAR — BESI BETON POLOS
-    // ═══════════════════════════════════════════════════════
-    if (urlMappingBesiBetonPolosPost[cleanUrl]) {
+    if (urlMappingHargaBesiBetonFromMoneyPageToMoneyChild[cleanUrl]) {
         generateBreadcrumbShared(
-            urlMappingBesiBetonPolosPost,
+            urlMappingHargaBesiBetonFromMoneyPageToMoneyChild,
             cleanUrl,
             [
                 { name: 'Material Konstruksi', url: 'https://www.betonjayareadymix.com/p/material-konstruksi.html' },
-                { name: 'Material Struktur Bangunan', url: 'https://www.betonjayareadymix.com/p/material-struktur-bangunan.html' },
-                { name: 'Besi Beton Polos', url: 'https://www.betonjayareadymix.com/p/besi-beton-polos.html' }
+                { name: 'Daftar Material Struktur Bangunan', url: 'https://www.betonjayareadymix.com/p/daftar-material-struktur-bangunan.html' },
+                { name: 'Perbandingan Material Struktur Bangunan', url: 'https://www.betonjayareadymix.com/p/perbandingan-material-struktur-bangunan.html' },
+                { name: 'Besi Beton', url: 'https://www.betonjayareadymix.com/p/besi-beton.html' },
+                { name: 'Harga Besi Beton', url: 'https://www.betonjayareadymix.com/p/harga-besi-beton.html' }
             ],
             'MATERIAL_KONSTRUKSI'
         );
@@ -2008,14 +1823,29 @@ function initMaterialStrukturPost() {
     // ═══════════════════════════════════════════════════════
     // [BLOK 16] SUB PILLAR — WIREMESH
     // ═══════════════════════════════════════════════════════
-    if (urlMappingWiremeshPost[cleanUrl]) {
+    if (urlMappingWiremeshFromMoneyMasterToVariant[cleanUrl]) {
         generateBreadcrumbShared(
-            urlMappingWiremeshPost,
+            urlMappingWiremeshFromMoneyMasterToVariant,
             cleanUrl,
             [
                 { name: 'Material Konstruksi', url: 'https://www.betonjayareadymix.com/p/material-konstruksi.html' },
-                { name: 'Material Struktur Bangunan', url: 'https://www.betonjayareadymix.com/p/material-struktur-bangunan.html' },
+                { name: 'Daftar Material Struktur Bangunan', url: 'https://www.betonjayareadymix.com/p/daftar-material-struktur-bangunan.html' },
+                { name: 'Perbandingan Material Struktur Bangunan', url: 'https://www.betonjayareadymix.com/p/perbandingan-material-struktur-bangunan.html' },
                 { name: 'Wiremesh', url: 'https://www.betonjayareadymix.com/p/wiremesh.html' }
+            ],
+            'MATERIAL_KONSTRUKSI'
+        );
+    }
+    if (urlMappingHargaWiremeshFromMoneyPageToVariant[cleanUrl]) {
+        generateBreadcrumbShared(
+            urlMappingHargaWiremeshFromMoneyPageToVariant,
+            cleanUrl,
+            [
+                { name: 'Material Konstruksi', url: 'https://www.betonjayareadymix.com/p/material-konstruksi.html' },
+                { name: 'Daftar Material Struktur Bangunan', url: 'https://www.betonjayareadymix.com/p/daftar-material-struktur-bangunan.html' },
+                { name: 'Perbandingan Material Struktur Bangunan', url: 'https://www.betonjayareadymix.com/p/perbandingan-material-struktur-bangunan.html' },
+                { name: 'Wiremesh', url: 'https://www.betonjayareadymix.com/p/wiremesh.html' },
+                { name: 'Harga Wiremesh', url: 'https://www.betonjayareadymix.com/p/harga-wiremesh.html' }
             ],
             'MATERIAL_KONSTRUKSI'
         );
@@ -2024,14 +1854,29 @@ function initMaterialStrukturPost() {
     // ═══════════════════════════════════════════════════════
     // [BLOK 17] SUB PILLAR — BONDEX
     // ═══════════════════════════════════════════════════════
-    if (urlMappingBondexPost[cleanUrl]) {
+    if (urlMappingBondexFromMoneyMasterToVariant[cleanUrl]) {
         generateBreadcrumbShared(
-            urlMappingBondexPost,
+            urlMappingBondexFromMoneyMasterToVariant,
             cleanUrl,
             [
                 { name: 'Material Konstruksi', url: 'https://www.betonjayareadymix.com/p/material-konstruksi.html' },
-                { name: 'Material Struktur Bangunan', url: 'https://www.betonjayareadymix.com/p/material-struktur-bangunan.html' },
+                { name: 'Daftar Material Struktur Bangunan', url: 'https://www.betonjayareadymix.com/p/daftar-material-struktur-bangunan.html' },
+                { name: 'Perbandingan Material Struktur Bangunan', url: 'https://www.betonjayareadymix.com/p/perbandingan-material-struktur-bangunan.html' },
                 { name: 'Bondex', url: 'https://www.betonjayareadymix.com/p/bondex.html' }
+            ],
+            'MATERIAL_KONSTRUKSI'
+        );
+    }
+    if (urlMappingHargaBondexFromMoneyPageToVariant[cleanUrl]) {
+        generateBreadcrumbShared(
+            urlMappingHargaBondexFromMoneyPageToVariant,
+            cleanUrl,
+            [
+                { name: 'Material Konstruksi', url: 'https://www.betonjayareadymix.com/p/material-konstruksi.html' },
+                { name: 'Daftar Material Struktur Bangunan', url: 'https://www.betonjayareadymix.com/p/daftar-material-struktur-bangunan.html' },
+                { name: 'Perbandingan Material Struktur Bangunan', url: 'https://www.betonjayareadymix.com/p/perbandingan-material-struktur-bangunan.html' },
+                { name: 'Bondex', url: 'https://www.betonjayareadymix.com/p/bondex.html' },
+                { name: 'Harga Bondex', url: 'https://www.betonjayareadymix.com/p/harga-bondex.html' }
             ],
             'MATERIAL_KONSTRUKSI'
         );
@@ -2040,29 +1885,14 @@ function initMaterialStrukturPost() {
     // ═══════════════════════════════════════════════════════
     // [BLOK 18] SUB PILLAR — BEKISTING (UMUM)
     // ═══════════════════════════════════════════════════════
-    if (urlMappingBekistingPost[cleanUrl]) {
+    if (urlMappingBekistingFromMoneyMasterToVariant[cleanUrl]) {
         generateBreadcrumbShared(
-            urlMappingBekistingPost,
+            urlMappingBekistingFromMoneyMasterToVariant,
             cleanUrl,
             [
                 { name: 'Material Konstruksi', url: 'https://www.betonjayareadymix.com/p/material-konstruksi.html' },
-                { name: 'Material Struktur Bangunan', url: 'https://www.betonjayareadymix.com/p/material-struktur-bangunan.html' },
-                { name: 'Bekisting', url: 'https://www.betonjayareadymix.com/p/bekisting.html' }
-            ],
-            'MATERIAL_KONSTRUKSI'
-        );
-    }
-
-    // ═══════════════════════════════════════════════════════
-    // [BLOK 19] SUB PILLAR — BEKISTING BAJA
-    // ═══════════════════════════════════════════════════════
-    if (urlMappingBekistingBajaPost[cleanUrl]) {
-        generateBreadcrumbShared(
-            urlMappingBekistingBajaPost,
-            cleanUrl,
-            [
-                { name: 'Material Konstruksi', url: 'https://www.betonjayareadymix.com/p/material-konstruksi.html' },
-                { name: 'Material Struktur Bangunan', url: 'https://www.betonjayareadymix.com/p/material-struktur-bangunan.html' },
+                { name: 'Daftar Material Struktur Bangunan', url: 'https://www.betonjayareadymix.com/p/daftar-material-struktur-bangunan.html' },
+                { name: 'Perbandingan Material Struktur Bangunan', url: 'https://www.betonjayareadymix.com/p/perbandingan-material-struktur-bangunan.html' },
                 { name: 'Bekisting', url: 'https://www.betonjayareadymix.com/p/bekisting.html' }
             ],
             'MATERIAL_KONSTRUKSI'
@@ -2072,15 +1902,16 @@ function initMaterialStrukturPost() {
     // ═══════════════════════════════════════════════════════
     // [BLOK 20] SUB PILLAR — BEKISTING KAYU
     // ═══════════════════════════════════════════════════════
-    if (urlMappingBekistingKayuPost[cleanUrl]) {
+    if (urlMappingHargaBekistingFromMoneyPageToVariant[cleanUrl]) {
         generateBreadcrumbShared(
-            urlMappingBekistingKayuPost,
+            urlMappingHargaBekistingFromMoneyPageToVariant,
             cleanUrl,
             [
                 { name: 'Material Konstruksi', url: 'https://www.betonjayareadymix.com/p/material-konstruksi.html' },
-                { name: 'Material Struktur Bangunan', url: 'https://www.betonjayareadymix.com/p/material-struktur-bangunan.html' },
+                { name: 'Daftar Material Struktur Bangunan', url: 'https://www.betonjayareadymix.com/p/daftar-material-struktur-bangunan.html' },
+                { name: 'Perbandingan Material Struktur Bangunan', url: 'https://www.betonjayareadymix.com/p/perbandingan-material-struktur-bangunan.html' },
                 { name: 'Bekisting', url: 'https://www.betonjayareadymix.com/p/bekisting.html' },
-                { name: 'Bekisting Kayu', url: 'https://www.betonjayareadymix.com/p/bekisting-kayu.html' }
+                { name: 'Harga Bekisting', url: 'https://www.betonjayareadymix.com/p/harga-bekisting.html' }
             ],
             'MATERIAL_KONSTRUKSI'
         );
@@ -2089,19 +1920,34 @@ function initMaterialStrukturPost() {
     // ═══════════════════════════════════════════════════════
     // [BLOK 21] SUB PILLAR — SCAFFOLDING
     // ═══════════════════════════════════════════════════════
-    if (urlMappingScaffoldingPost[cleanUrl]) {
+    if (urlMappingScaffoldingFromMoneyMasterToVariant[cleanUrl]) {
         generateBreadcrumbShared(
-            urlMappingScaffoldingPost,
+            urlMappingScaffoldingFromMoneyMasterToVariant,
             cleanUrl,
             [
                 { name: 'Material Konstruksi', url: 'https://www.betonjayareadymix.com/p/material-konstruksi.html' },
-                { name: 'Material Struktur Bangunan', url: 'https://www.betonjayareadymix.com/p/material-struktur-bangunan.html' },
+                { name: 'Daftar Material Struktur Bangunan', url: 'https://www.betonjayareadymix.com/p/daftar-material-struktur-bangunan.html' },
+                { name: 'Perbandingan Material Struktur Bangunan', url: 'https://www.betonjayareadymix.com/p/perbandingan-material-struktur-bangunan.html' },
                 { name: 'Scaffolding', url: 'https://www.betonjayareadymix.com/p/scaffolding.html' }
             ],
             'MATERIAL_KONSTRUKSI'
         );
     }
-
+    if (urlMappingHargaScaffoldingFromMoneyPageToVariant[cleanUrl]) {
+        generateBreadcrumbShared(
+            urlMappingHargaScaffoldingFromMoneyPageToVariant,
+            cleanUrl,
+            [
+                { name: 'Material Konstruksi', url: 'https://www.betonjayareadymix.com/p/material-konstruksi.html' },
+                { name: 'Daftar Material Struktur Bangunan', url: 'https://www.betonjayareadymix.com/p/daftar-material-struktur-bangunan.html' },
+                { name: 'Perbandingan Material Struktur Bangunan', url: 'https://www.betonjayareadymix.com/p/perbandingan-material-struktur-bangunan.html' },
+                { name: 'Scaffolding', url: 'https://www.betonjayareadymix.com/p/scaffolding.html' },
+                { name: 'Harga Scaffolding', url: 'https://www.betonjayareadymix.com/p/harga-scaffolding.html' }
+            ],
+            'MATERIAL_KONSTRUKSI'
+        );
+    }
+   
     // ═══════════════════════════════════════════════════════
     // [BLOK 22] SUB PILLAR — PEREKAT BETON EPOXY
     // ═══════════════════════════════════════════════════════
@@ -2121,13 +1967,14 @@ function initMaterialStrukturPost() {
     // ═══════════════════════════════════════════════════════
     // [BLOK 23] SUB PILLAR — MORTAR STRUKTURAL
     // ═══════════════════════════════════════════════════════
-    if (urlMappingMortarStrukturalPost[cleanUrl]) {
+    if (urlMappingMortarStrukturalFromMoneyMasterToVariant[cleanUrl]) {
         generateBreadcrumbShared(
-            urlMappingMortarStrukturalPost,
+            urlMappingMortarStrukturalFromMoneyMasterToVariant,
             cleanUrl,
             [
-                { name: 'Material Konstruksi', url: 'https://www.betonjayareadymix.com/p/material-konstruksi.html' },
-                { name: 'Material Struktur Bangunan', url: 'https://www.betonjayareadymix.com/p/material-struktur-bangunan.html' },
+               { name: 'Material Konstruksi', url: 'https://www.betonjayareadymix.com/p/material-konstruksi.html' },
+                { name: 'Daftar Material Struktur Bangunan', url: 'https://www.betonjayareadymix.com/p/daftar-material-struktur-bangunan.html' },
+                { name: 'Perbandingan Material Struktur Bangunan', url: 'https://www.betonjayareadymix.com/p/perbandingan-material-struktur-bangunan.html' },
                 { name: 'Mortar Struktural', url: 'https://www.betonjayareadymix.com/p/mortar-struktural.html' }
             ],
             'MATERIAL_KONSTRUKSI'
@@ -2135,20 +1982,36 @@ function initMaterialStrukturPost() {
     }
 
     // ═══════════════════════════════════════════════════════
-    // [BLOK 24] SUB PILLAR — ALUMINIUM
+    // [BLOK 24] — ALUMINIUM
     // ═══════════════════════════════════════════════════════
-    if (urlMappingAluminiumPost[cleanUrl]) {
+    if (urlMappingAluminiumFromMoneyMasterToVariant[cleanUrl]) {
         generateBreadcrumbShared(
-            urlMappingAluminiumPost,
+            urlMappingAluminiumFromMoneyMasterToVariant,
             cleanUrl,
             [
-                { name: 'Material Konstruksi', url: 'https://www.betonjayareadymix.com/p/material-konstruksi.html' },
-                { name: 'Material Struktur Bangunan', url: 'https://www.betonjayareadymix.com/p/material-struktur-bangunan.html' },
+                 { name: 'Material Konstruksi', url: 'https://www.betonjayareadymix.com/p/material-konstruksi.html' },
+                { name: 'Daftar Material Struktur Bangunan', url: 'https://www.betonjayareadymix.com/p/daftar-material-struktur-bangunan.html' },
+                { name: 'Perbandingan Material Struktur Bangunan', url: 'https://www.betonjayareadymix.com/p/perbandingan-material-struktur-bangunan.html' },
                 { name: 'Aluminium', url: 'https://www.betonjayareadymix.com/p/aluminium.html' }
             ],
             'MATERIAL_KONSTRUKSI'
         );
     }
+    if (urlMappingHargaAluminiumFromMoneyPageToVariant[cleanUrl]) {
+        generateBreadcrumbShared(
+            urlMappingHargaAluminiumFromMoneyPageToVariant,
+            cleanUrl,
+            [
+                 { name: 'Material Konstruksi', url: 'https://www.betonjayareadymix.com/p/material-konstruksi.html' },
+                { name: 'Daftar Material Struktur Bangunan', url: 'https://www.betonjayareadymix.com/p/daftar-material-struktur-bangunan.html' },
+                { name: 'Perbandingan Material Struktur Bangunan', url: 'https://www.betonjayareadymix.com/p/perbandingan-material-struktur-bangunan.html' },
+                { name: 'Aluminium', url: 'https://www.betonjayareadymix.com/p/aluminium.html' },
+                { name: 'Harga Aluminium', url: 'https://www.betonjayareadymix.com/p/harga-aluminium.html' }
+            ],
+            'MATERIAL_KONSTRUKSI'
+        );
+    }
+  
 
 } // <-- penutup fungsi initMaterialStrukturPost
 
