@@ -77,7 +77,7 @@ const urlMappingMaterialKelistrikanFromSub2Sub1 = {
 const urlMappingMaterialModularPrefabrikasiFromSub2Sub1 = {
     "https://www.betonjayareadymix.com/p/perbandingan-modular-prefabrikasi.html": "Perbandingan Material Modular Prefabrikasi"
 };
-
+/*
 // ============================================================
 // [VARIANT] - MATERIAL STRUKTUR BANGUNAN
 // ============================================================
@@ -107,9 +107,93 @@ const urlMappingMaterialStrukturBangunanFromSub1MoneyMaster = {
      "https://www.betonjayareadymix.com/p/semen-putih.html": "Semen Putih",
      "https://www.betonjayareadymix.com/p/bekisting-kayu.html": "Bekisting Kayu",
     "https://www.betonjayareadymix.com/p/mortar-struktural.html": "Mortar Struktural"
-    //sub variant "https://www.betonjayareadymix.com/p/perekat-beton-epoxy.html": "Perekat Beton Epoxy"
+     "https://www.betonjayareadymix.com/p/perekat-beton-epoxy.html": "Perekat Beton Epoxy"
+};
+*/
+// ═════════════════════════════════════════════════════════════════════
+// 📂 PARENT: perbandingan-produk-material (Sub-Pillar Tipe 1)
+// ➔ CHILD: Money-Master (Semua Kategori Material Utama)
+// ═════════════════════════════════════════════════════════════════════
+const urlMappingPerbandinganMaterialStrukturBangunanFromSub1ToMoneyMaster = {
+  "https://www.betonjayareadymix.com/p/baja-ringan.html": "Baja Ringan",
+  "https://www.betonjayareadymix.com/p/besi-beton.html": "Besi Beton",
+  "https://www.betonjayareadymix.com/p/wiremesh.html": "Wiremesh",
+  "https://www.betonjayareadymix.com/p/bondex.html": "Bondex",
+  "https://www.betonjayareadymix.com/p/bekisting.html": "Bekisting",
+  "https://www.betonjayareadymix.com/p/aluminium.html": "Aluminium",
+  "https://www.betonjayareadymix.com/p/scaffolding.html": "Scaffolding",
+  "https://www.betonjayareadymix.com/p/semen-portland.html": "Semen Portland",
+  "https://www.betonjayareadymix.com/p/semen-instan.html": "Semen Instan",
+  "https://www.betonjayareadymix.com/p/semen-putih.html": "Semen Putih",
+  "https://www.betonjayareadymix.com/p/mortar-struktural.html": "Mortar Struktural",
+  "https://www.betonjayareadymix.com/p/ready-mix.html": "Ready Mix",
+  "https://www.betonjayareadymix.com/p/beton-ready-mix.html": "Beton Ready Mix",
+  "https://www.betonjayareadymix.com/p/cor-beton.html": "Cor Beton",
+  "https://www.betonjayareadymix.com/p/jayamix.html": "Jayamix",
+  "https://www.betonjayareadymix.com/p/batching-plant.html": "Batching Plant",
+  "https://www.betonjayareadymix.com/p/scg.html": "SCG",
+  "https://www.betonjayareadymix.com/p/adhimix.html": "Adhimix",
+  "https://www.betonjayareadymix.com/p/pionir-beton.html": "Pionir Beton",
+  "https://www.betonjayareadymix.com/p/fresh-beton.html": "Fresh Beton",
+  "https://www.betonjayareadymix.com/p/karya-beton.html": "Karya Beton",
+  "https://www.betonjayareadymix.com/p/farika-beton.html": "Farika Beton"
+};
+// ═════════════════════════════════════════════════════════════════════
+// 📂 PARENT: baja-ringan (Money-Master) ➔ Money-Page
+// ═════════════════════════════════════════════════════════════════════
+const urlMappingBajaRinganFromMoneyMasterToMoneyPage = {
+  "https://www.betonjayareadymix.com/p/harga-baja-ringan.html": "Harga Baja Ringan"
+//  "https://www.betonjayareadymix.com/2019/04/baja-ringan-harga.html": "Baja Ringan Harga"
 };
 
+// ═════════════════════════════════════════════════════════════════════
+// 📂 PARENT: besi-beton (Money-Master) ➔ Money-Page
+// ═════════════════════════════════════════════════════════════════════
+const urlMappingBesiBetonFromMoneyMasterToMoneyPage = {
+  "https://www.betonjayareadymix.com/p/harga-besi-beton.html": "Harga Besi Beton"
+};
+
+// ═════════════════════════════════════════════════════════════════════
+// 📂 PARENT: wiremesh (Money-Master) ➔ Money-Page
+// ═════════════════════════════════════════════════════════════════════
+const urlMappingWiremeshFromMoneyMasterToMoneyPage = {
+  "https://www.betonjayareadymix.com/p/harga-wiremesh.html": "Harga Wiremesh"
+};
+
+// ═════════════════════════════════════════════════════════════════════
+// 📂 PARENT: bondex (Money-Master) ➔ Money-Page
+// ═════════════════════════════════════════════════════════════════════
+const urlMappingBondexFromMoneyMasterToMoneyPage = {
+  "https://www.betonjayareadymix.com/p/harga-bondex.html": "Harga Bondex"
+};
+
+// ═════════════════════════════════════════════════════════════════════
+// 📂 PARENT: bekisting (Money-Master) ➔ Money-Page
+// ═════════════════════════════════════════════════════════════════════
+const urlMappingBekistingFromMoneyMasterToMoneyPage = {
+  "https://www.betonjayareadymix.com/p/harga-bekisting.html": "Harga Bekisting"
+};
+
+// ═════════════════════════════════════════════════════════════════════
+// 📂 PARENT: aluminium (Money-Master) ➔ Money-Page
+// ═════════════════════════════════════════════════════════════════════
+const urlMappingAluminiumFromMoneyMasterToMoneyPage = {
+  "https://www.betonjayareadymix.com/p/harga-aluminium.html": "Harga Aluminium"
+};
+
+// ═════════════════════════════════════════════════════════════════════
+// 📂 PARENT: scaffolding (Money-Master) ➔ Money-Page
+// ═════════════════════════════════════════════════════════════════════
+const urlMappingScaffoldingFromMoneyMasterToMoneyPage = {
+  "https://www.betonjayareadymix.com/p/harga-scaffolding.html": "Harga Scaffolding"
+};
+
+// ═════════════════════════════════════════════════════════════════════
+// 📂 PARENT: ready-mix (Money-Master) ➔ Money-Page
+// ═════════════════════════════════════════════════════════════════════
+const urlMappingReadyMixFromMoneyMasterToMoneyPage = {
+  "https://www.betonjayareadymix.com/p/harga-ready-mix.html": "Harga Ready Mix"
+};
 // ============================================================
 // [SUB2] - MATERIAL READY MIX
 // ============================================================
@@ -332,7 +416,15 @@ const urlMappingMaterialLainnya = {
         urlMappingMaterialKonstruksiKhususFromSub2Sub1,
         urlMappingMaterialKelistrikanFromSub2Sub1,
         urlMappingMaterialModularPrefabrikasiFromSub2Sub1,
-        urlMappingMaterialStrukturBangunanFromSub1MoneyMaster,
+        urlMappingPerbandinganMaterialStrukturBangunanFromSub1ToMoneyMaster,
+        urlMappingBajaRinganFromMoneyMasterToMoneyPage,
+        urlMappingBesiBetonFromMoneyMasterToMoneyPage,
+        urlMappingWiremeshFromMoneyMasterToMoneyPage,
+        urlMappingBondexFromMoneyMasterToMoneyPage,
+        urlMappingBekistingFromMoneyMasterToMoneyPage,
+        urlMappingAluminiumFromMoneyMasterToMoneyPage,
+        urlMappingScaffoldingFromMoneyMasterToMoneyPage,
+        urlMappingReadyMixFromMoneyMasterToMoneyPage,
      
        // urlMappingMaterialReadyMix,
         urlMappingMaterialDindingPenutup,
@@ -587,12 +679,11 @@ function initMaterialKons() {
             'MATERIAL_KONSTRUKSI'
         );
     }
-    
-   
+    //MATERIAL STRUKTUR BANGUNAN
     // ───────────────────────────────────────────────────────
-    if (urlMappingMaterialStrukturBangunanFromSub1MoneyMaster[cleanUrlMaterialKons]) {
+    if (urlMappingPerbandinganMaterialStrukturBangunanFromSub1ToMoneyMaster[cleanUrlMaterialKons]) {
         generateBreadcrumbShared(
-            urlMappingMaterialStrukturBangunanFromSub1MoneyMaster,
+            urlMappingPerbandinganMaterialStrukturBangunanFromSub1ToMoneyMaster,
             cleanUrlMaterialKons,
             [
                 { name: 'Material Konstruksi', url: 'https://www.betonjayareadymix.com/p/material-konstruksi.html' },
@@ -602,8 +693,111 @@ function initMaterialKons() {
             'MATERIAL_KONSTRUKSI'
         );
     }
-
-   
+    if (urlMappingBajaRinganFromMoneyMasterToMoneyPage[cleanUrlMaterialKons]) {
+        generateBreadcrumbShared(
+            urlMappingBajaRinganFromMoneyMasterToMoneyPage,
+            cleanUrlMaterialKons,
+            [
+                { name: 'Material Konstruksi', url: 'https://www.betonjayareadymix.com/p/material-konstruksi.html' },
+                { name: 'Daftar Material Struktur Bangunan', url: 'https://www.betonjayareadymix.com/p/daftar-material-struktur-bangunan.html' },
+                { name: 'Perbandingan Material Struktur Bangunan', url: 'https://www.betonjayareadymix.com/p/perbandingan-material-struktur-bangunan.html' },
+                 { name: 'Baja Ringan', url: 'https://www.betonjayareadymix.com/p/baja-ringan.html' }
+            ],
+            'MATERIAL_KONSTRUKSI'
+        );
+    }
+    if (urlMappingBesiBetonFromMoneyMasterToMoneyPage[cleanUrlMaterialKons]) {
+        generateBreadcrumbShared(
+            urlMappingBesiBetonFromMoneyMasterToMoneyPage,
+            cleanUrlMaterialKons,
+            [
+                { name: 'Material Konstruksi', url: 'https://www.betonjayareadymix.com/p/material-konstruksi.html' },
+                { name: 'Daftar Material Struktur Bangunan', url: 'https://www.betonjayareadymix.com/p/daftar-material-struktur-bangunan.html' },
+                { name: 'Perbandingan Material Struktur Bangunan', url: 'https://www.betonjayareadymix.com/p/perbandingan-material-struktur-bangunan.html' },
+                 { name: 'Besi Beton', url: 'https://www.betonjayareadymix.com/p/besi-beton.html' }
+            ],
+            'MATERIAL_KONSTRUKSI'
+        );
+    }
+   if (urlMappingWiremeshFromMoneyMasterToMoneyPage[cleanUrlMaterialKons]) {
+        generateBreadcrumbShared(
+            urlMappingWiremeshFromMoneyMasterToMoneyPage,
+            cleanUrlMaterialKons,
+            [
+                { name: 'Material Konstruksi', url: 'https://www.betonjayareadymix.com/p/material-konstruksi.html' },
+                { name: 'Daftar Material Struktur Bangunan', url: 'https://www.betonjayareadymix.com/p/daftar-material-struktur-bangunan.html' },
+                { name: 'Perbandingan Material Struktur Bangunan', url: 'https://www.betonjayareadymix.com/p/perbandingan-material-struktur-bangunan.html' },
+                 { name: 'Wiremesh', url: 'https://www.betonjayareadymix.com/p/wiremesh.html' }
+            ],
+            'MATERIAL_KONSTRUKSI'
+        );
+    } 
+   if (urlMappingBondexFromMoneyMasterToMoneyPage[cleanUrlMaterialKons]) {
+        generateBreadcrumbShared(
+            urlMappingBondexFromMoneyMasterToMoneyPage,
+            cleanUrlMaterialKons,
+            [
+                { name: 'Material Konstruksi', url: 'https://www.betonjayareadymix.com/p/material-konstruksi.html' },
+                { name: 'Daftar Material Struktur Bangunan', url: 'https://www.betonjayareadymix.com/p/daftar-material-struktur-bangunan.html' },
+                { name: 'Perbandingan Material Struktur Bangunan', url: 'https://www.betonjayareadymix.com/p/perbandingan-material-struktur-bangunan.html' },
+                 { name: 'Bondex', url: 'https://www.betonjayareadymix.com/p/bondex.html' }
+            ],
+            'MATERIAL_KONSTRUKSI'
+        );
+    }
+    if (urlMappingBekistingFromMoneyMasterToMoneyPage[cleanUrlMaterialKons]) {
+        generateBreadcrumbShared(
+            urlMappingBekistingFromMoneyMasterToMoneyPage,
+            cleanUrlMaterialKons,
+            [
+                { name: 'Material Konstruksi', url: 'https://www.betonjayareadymix.com/p/material-konstruksi.html' },
+                { name: 'Daftar Material Struktur Bangunan', url: 'https://www.betonjayareadymix.com/p/daftar-material-struktur-bangunan.html' },
+                { name: 'Perbandingan Material Struktur Bangunan', url: 'https://www.betonjayareadymix.com/p/perbandingan-material-struktur-bangunan.html' },
+                 { name: 'Bekisting', url: 'https://www.betonjayareadymix.com/p/bekisting.html' }
+            ],
+            'MATERIAL_KONSTRUKSI'
+        );
+    }
+   if (urlMappingAluminiumFromMoneyMasterToMoneyPage[cleanUrlMaterialKons]) {
+        generateBreadcrumbShared(
+            urlMappingAluminiumFromMoneyMasterToMoneyPage,
+            cleanUrlMaterialKons,
+            [
+                { name: 'Material Konstruksi', url: 'https://www.betonjayareadymix.com/p/material-konstruksi.html' },
+                { name: 'Daftar Material Struktur Bangunan', url: 'https://www.betonjayareadymix.com/p/daftar-material-struktur-bangunan.html' },
+                { name: 'Perbandingan Material Struktur Bangunan', url: 'https://www.betonjayareadymix.com/p/perbandingan-material-struktur-bangunan.html' },
+                 { name: 'AluminiumF', url: 'https://www.betonjayareadymix.com/p/aluminium.html' }
+            ],
+            'MATERIAL_KONSTRUKSI'
+        );
+    } 
+   if (urlMappingScaffoldingFromMoneyMasterToMoneyPage[cleanUrlMaterialKons]) {
+        generateBreadcrumbShared(
+            urlMappingScaffoldingFromMoneyMasterToMoneyPage,
+            cleanUrlMaterialKons,
+            [
+                { name: 'Material Konstruksi', url: 'https://www.betonjayareadymix.com/p/material-konstruksi.html' },
+                { name: 'Daftar Material Struktur Bangunan', url: 'https://www.betonjayareadymix.com/p/daftar-material-struktur-bangunan.html' },
+                { name: 'Perbandingan Material Struktur Bangunan', url: 'https://www.betonjayareadymix.com/p/perbandingan-material-struktur-bangunan.html' },
+                 { name: 'Scaffolding', url: 'https://www.betonjayareadymix.com/p/scaffolding.html' }
+            ],
+            'MATERIAL_KONSTRUKSI'
+        );
+    }
+    if (urlMappingReadyMixFromMoneyMasterToMoneyPage[cleanUrlMaterialKons]) {
+        generateBreadcrumbShared(
+            urlMappingReadyMixFromMoneyMasterToMoneyPage,
+            cleanUrlMaterialKons,
+            [
+                { name: 'Material Konstruksi', url: 'https://www.betonjayareadymix.com/p/material-konstruksi.html' },
+                { name: 'Daftar Material Struktur Bangunan', url: 'https://www.betonjayareadymix.com/p/daftar-material-struktur-bangunan.html' },
+                { name: 'Perbandingan Material Struktur Bangunan', url: 'https://www.betonjayareadymix.com/p/perbandingan-material-struktur-bangunan.html' },
+                 { name: 'Ready Mix', url: 'https://www.betonjayareadymix.com/p/ready-mix.html' }
+            ],
+            'MATERIAL_KONSTRUKSI'
+        );
+    }
+    
     // ───────────────────────────────────────────────────────
     // [BLOK 6] VARIANT — DINDING PENUTUP
     // ───────────────────────────────────────────────────────
