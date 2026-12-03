@@ -172,7 +172,7 @@ const urlMappingBatchingPlantFromMoneyMasterToMoneyPage = {
   "https://www.betonjayareadymix.com/p/scg-batching-plant.html": "SCG Batching Plant",
   "https://www.betonjayareadymix.com/p/batching-plant-adhimix.html": "Batching Plant Adhimix",
   "https://www.betonjayareadymix.com/p/batching-plant-pionirbeton.html": "Batching Plant Pionirbeton",
-  "https://www.betonjayareadymix.com/p/batching-plant-karya-beton.html": "Batching Plant Karya Beton"
+  "https://www.betonjayareadymix.com/2018/08/batching-plant-karya-beton.html": "Batching Plant Karya Beton"
 };
 
 // ═════════════════════════════════════════════════════════════════════
@@ -465,7 +465,6 @@ const urlMappingMaterialLainnya = {
         urlMappingScaffoldingFromMoneyMasterToMoneyPage,
         urlMappingReadyMixFromMoneyMasterToMoneyPage,
         urlMappingCorBetonFromMoneyMasterToMoneyPage,
-        urlMappingBatchingPlantFromMoneyMasterToMoneyPage,
         
        // urlMappingMaterialReadyMix,
         urlMappingMaterialDindingPenutup,
@@ -851,20 +850,7 @@ function initMaterialKons() {
             'MATERIAL_KONSTRUKSI'
         );
     }
-    if (urlMappingBatchingPlantFromMoneyMasterToMoneyPage[cleanUrlMaterialKons]) {
-        generateBreadcrumbShared(
-            urlMappingBatchingPlantFromMoneyMasterToMoneyPage,
-            cleanUrlMaterialKons,
-            [
-                { name: 'Material Konstruksi', url: 'https://www.betonjayareadymix.com/p/material-konstruksi.html' },
-                { name: 'Daftar Material Struktur Bangunan', url: 'https://www.betonjayareadymix.com/p/daftar-material-struktur-bangunan.html' },
-                { name: 'Perbandingan Material Struktur Bangunan', url: 'https://www.betonjayareadymix.com/p/perbandingan-material-struktur-bangunan.html' },
-                 { name: 'Batching Plant', url: 'https://www.betonjayareadymix.com/p/batching-plant.html' }
-            ],
-            'MATERIAL_KONSTRUKSI'
-        );
-    } 
-    
+
     // ───────────────────────────────────────────────────────
     // [BLOK 6] VARIANT — DINDING PENUTUP
     // ───────────────────────────────────────────────────────
