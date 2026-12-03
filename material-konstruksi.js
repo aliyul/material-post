@@ -164,16 +164,6 @@ const urlMappingCorBetonFromMoneyMasterToMoneyPage = {
   //redirect ke harga beton cor "https://www.betonjayareadymix.com/2021/12/daftar-harga-cor-beton.html": "Daftar Harga Cor Beton"
 };
 
-// ═════════════════════════════════════════════════════════════════════
-// 📂 PARENT: batching-plant (Money-Master)
-// ➔ CHILD: Money-Page (Brand Plant)
-// ═════════════════════════════════════════════════════════════════════
-const urlMappingBatchingPlantFromMoneyMasterToMoneyPage = {
-  "https://www.betonjayareadymix.com/p/scg-batching-plant.html": "SCG Batching Plant",
-  "https://www.betonjayareadymix.com/p/batching-plant-adhimix.html": "Batching Plant Adhimix",
-  "https://www.betonjayareadymix.com/p/batching-plant-pionirbeton.html": "Batching Plant Pionirbeton",
-  "https://www.betonjayareadymix.com/2018/08/batching-plant-karya-beton.html": "Batching Plant Karya Beton"
-};
 
 // ═════════════════════════════════════════════════════════════════════
 // 📂 PARENT: baja-ringan (Money-Master) ➔ Money-Page
