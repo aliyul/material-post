@@ -126,8 +126,9 @@ const urlMappingPerbandinganMaterialStrukturBangunanFromSub1ToMoneyMaster = {
   "https://www.betonjayareadymix.com/p/semen-instan.html": "Semen Instan",
   "https://www.betonjayareadymix.com/p/semen-putih.html": "Semen Putih",
   "https://www.betonjayareadymix.com/p/mortar-struktural.html": "Mortar Struktural",
-  "https://www.betonjayareadymix.com/p/ready-mix.html": "Ready Mix"
-//  "https://www.betonjayareadymix.com/p/batching-plant.html": "Batching Plant"
+  "https://www.betonjayareadymix.com/p/ready-mix.html": "Ready Mix",
+  "https://www.betonjayareadymix.com/p/cor-beton.html": "Cor Beton",
+  "https://www.betonjayareadymix.com/p/batching-plant.html": "Batching Plant"
     
 };
 // ═════════════════════════════════════════════════════════════════════
@@ -136,8 +137,6 @@ const urlMappingPerbandinganMaterialStrukturBangunanFromSub1ToMoneyMaster = {
 // ═════════════════════════════════════════════════════════════════════
 const urlMappingReadyMixFromMoneyMasterToMoneyPage = {
    "https://www.betonjayareadymix.com/p/harga-ready-mix.html": "Harga Ready Mix",
-    "https://www.betonjayareadymix.com/p/harga-beton-cor.html": "Harga Beton Cor",
-    "https://www.betonjayareadymix.com/p/cor-beton.html": "Cor Beton",
    "https://www.betonjayareadymix.com/p/batching-plant.html": "Batching Plant",
    "https://www.betonjayareadymix.com/p/jayamix.html": "Jayamix",
   "https://www.betonjayareadymix.com/p/adhimix.html": "Adhimix",
@@ -154,16 +153,17 @@ const urlMappingReadyMixFromMoneyMasterToMoneyPage = {
 
 };
 
-/*
+
 // ═════════════════════════════════════════════════════════════════════
 // 📂 PARENT: cor-beton (Money-Master)
 // ➔ CHILD: Money-Page (Pricing Hub)
 // ═════════════════════════════════════════════════════════════════════
 const urlMappingCorBetonFromMoneyMasterToMoneyPage = {
+  "https://www.betonjayareadymix.com/p/harga-beton-cor.html": "Harga Beton Cor"
   //redirect ke halaman /p "https://www.betonjayareadymix.com/2018/04/harga-beton-cor.html": "Harga Beton Cor",
   //redirect ke harga beton cor "https://www.betonjayareadymix.com/2021/12/daftar-harga-cor-beton.html": "Daftar Harga Cor Beton"
 };
-*/
+
 
 // ═════════════════════════════════════════════════════════════════════
 // 📂 PARENT: baja-ringan (Money-Master) ➔ Money-Page
@@ -454,6 +454,7 @@ const urlMappingMaterialLainnya = {
         urlMappingAluminiumFromMoneyMasterToMoneyPage,
         urlMappingScaffoldingFromMoneyMasterToMoneyPage,
         urlMappingReadyMixFromMoneyMasterToMoneyPage,
+        urlMappingCorBetonFromMoneyMasterToMoneyPage,
         
        // urlMappingMaterialReadyMix,
         urlMappingMaterialDindingPenutup,
@@ -826,7 +827,20 @@ function initMaterialKons() {
             'MATERIAL_KONSTRUKSI'
         );
     }
-   
+    if (urlMappingCorBetonFromMoneyMasterToMoneyPage[cleanUrlMaterialKons]) {
+        generateBreadcrumbShared(
+            urlMappingCorBetonFromMoneyMasterToMoneyPage,
+            cleanUrlMaterialKons,
+            [
+                { name: 'Material Konstruksi', url: 'https://www.betonjayareadymix.com/p/material-konstruksi.html' },
+                { name: 'Daftar Material Struktur Bangunan', url: 'https://www.betonjayareadymix.com/p/daftar-material-struktur-bangunan.html' },
+                { name: 'Perbandingan Material Struktur Bangunan', url: 'https://www.betonjayareadymix.com/p/perbandingan-material-struktur-bangunan.html' },
+                 { name: 'Cor Beton', url: 'https://www.betonjayareadymix.com/p/cor-beton.html' }
+            ],
+            'MATERIAL_KONSTRUKSI'
+        );
+    }
+
     // ───────────────────────────────────────────────────────
     // [BLOK 6] VARIANT — DINDING PENUTUP
     // ───────────────────────────────────────────────────────
