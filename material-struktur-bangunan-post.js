@@ -237,7 +237,7 @@ const urlMappingFarikaBetonFromMoneyPageToMoneyChild = {
 // 📂 PARENT: batching-plant (Money-Master)
 // ➔ CHILD: Money-Page (Brand Plant)
 // ═════════════════════════════════════════════════════════════════════
-const urlMappingBatchingPlantFromMoneyMasterToMoneyChild = {
+const urlMappingBatchingPlantFromMoneyPageToMoneyChild = {
   "https://www.betonjayareadymix.com/2021/08/batching-plant-terdekat.html": "Batching Plant Terdekat",
   "https://www.betonjayareadymix.com/2018/08/batching-plant-depok.html": "Batching Plant Depok",
   "https://www.betonjayareadymix.com/2018/08/batching-plant-tangerang.html": "Batching Plant Tangerang",
@@ -636,8 +636,8 @@ const urlMappingReadyMixFromMoneyMasterToVariant = {
   "https://www.betonjayareadymix.com/2021/03/ready-mix-tiga-roda.html": "Ready Mix Tiga Roda",
   "https://www.betonjayareadymix.com/2021/08/beton-cor-merah-putih.html": "Beton Cor Merah Putih",
   "https://www.betonjayareadymix.com/2021/03/jual-beton-ready-mix.html": "Jual Beton Ready Mix",
-  "https://www.betonjayareadymix.com/2021/03/cari-harga-beton-ready-mix.html": "Cari Harga Beton Ready Mix",
   "https://www.betonjayareadymix.com/2021/08/cara-order-ready-mix.html": "Cara Order Ready Mix",
+  "https://www.betonjayareadymix.com/2021/03/cari-harga-beton-ready-mix.html": "Cari Harga Beton Ready Mix",
   "https://www.betonjayareadymix.com/2021/08/harga-ready-mix-tiga-roda.html": "Harga Ready Mix Tiga Roda"
 };
 // ═════════════════════════════════════════════════════════════════════
@@ -1532,8 +1532,7 @@ const urlMappingSemenPutihPost = {
 
     var ALL_MAPPINGS = [
        urlMappingHargaReadyMixFromMoneyPageToVariant,
-       urlMappingBatchingPlantFromMoneyMasterToMoneyChild,
-      urlMappingBatchingPlantFromMoneyMasterToMoneyChild,
+       urlMappingBatchingPlantFromMoneyPageToMoneyChild,
       
        urlMappingJayamixFromMoneyPageToVariant,
       urlMappingAdhimixFromMoneyPageToVariant,
@@ -1689,14 +1688,15 @@ function initMaterialStrukturPost() {
     }
 
   //BATCHING PLANT
-  if (urlMappingBatchingPlantFromMoneyMasterToMoneyChild[cleanUrl]) {
+  if (urlMappingBatchingPlantFromMoneyPageToMoneyChild[cleanUrl]) {
         generateBreadcrumbShared(
-            urlMappingBatchingPlantFromMoneyMasterToMoneyChild,
+            urlMappingBatchingPlantFromMoneyPageToMoneyChild,
             cleanUrl,
             [
                 { name: 'Material Konstruksi', url: 'https://www.betonjayareadymix.com/p/material-konstruksi.html' },
                 { name: 'Daftar Material Struktur Bangunan', url: 'https://www.betonjayareadymix.com/p/daftar-material-struktur-bangunan.html' },
                 { name: 'Perbandingan Material Struktur Bangunan', url: 'https://www.betonjayareadymix.com/p/perbandingan-material-struktur-bangunan.html' },
+                { name: 'Ready Mix', url: 'https://www.betonjayareadymix.com/p/ready-mix.html'},
                 { name: 'Batching Plant', url: 'https://www.betonjayareadymix.com/p/batching-plant.html'}
             ],
             'MATERIAL_KONSTRUKSI'
