@@ -60,7 +60,7 @@ const urlMappingHargaReadyMixFromMoneyPageToVariant = {
 const urlMappingJayamixFromMoneyPageToVariant = {
   "https://www.betonjayareadymix.com/2021/03/cara-pesan-jayamix.html": "Cara Pesan Jayamix",
   "https://www.betonjayareadymix.com/2021/03/ukuran-jayamix.html": "Ukuran Jayamix",
-  "https://www.betonjayareadymix.com/2018/04/1-mobil-jayamix-berapa-kubik.html": "1 Mobil Jayamix Berapa Kubik",
+  "https://www.betonjayareadymix.com/2021/03/1-mobil-jayamix-berapa-kubik.html": "1 Mobil Jayamix Berapa Kubik",
   "https://www.betonjayareadymix.com/2021/12/daftar-harga-cor-beton-jayamix.html": "Daftar Harga Cor Beton Jayamix",
   "https://www.betonjayareadymix.com/2021/04/harga-ready-mix-jayamix.html": "Harga Ready Mix Jayamix",
   "https://www.betonjayareadymix.com/2021/08/harga-jayamix-paling-murah.html": "Harga Jayamix Paling Murah",
