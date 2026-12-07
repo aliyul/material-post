@@ -137,6 +137,23 @@ const urlMappingScgReadymixFromMoneyPageToVariant = {
   "https://www.betonjayareadymix.com/2018/08/scg-batching-plant.html": "SCG Batching Plant"
 };
 // ═════════════════════════════════════════════════════════════════════
+// 📂 PARENT: scg-readymix (Money-Page)
+// ➔ CHILD: Money-Child (Lokasi Produk SCG)
+// ═════════════════════════════════════════════════════════════════════
+const urlMappingScgReadymixFromMoneyPageToMoneyChild = {
+  "https://www.betonjayareadymix.com/2018/08/scg-jakarta.html": "SCG Jakarta",
+  "https://www.betonjayareadymix.com/2018/08/scg-jayamix-dki-jakarta.html": "SCG Jayamix DKI Jakarta",
+  "https://www.betonjayareadymix.com/2018/04/scg-readymix-jakarta.html": "SCG Ready Mix Jakarta",
+  "https://www.betonjayareadymix.com/2018/08/scg-ready-mix-cirebon.html": "SCG Ready Mix Cirebon",
+  "https://www.betonjayareadymix.com/2018/08/scg-jayamix-bogor.html": "SCG Jayamix Bogor",
+  "https://www.betonjayareadymix.com/2018/08/scg-jayamix-depok.html": "SCG Jayamix Depok",
+  "https://www.betonjayareadymix.com/2018/08/scg-jayamix-tangerang.html": "SCG Jayamix Tangerang",
+  "https://www.betonjayareadymix.com/2018/08/scg-jayamix-karawang.html": "SCG Jayamix Karawang",
+  "https://www.betonjayareadymix.com/2018/08/scg-jayamix-majalengka.html": "SCG Jayamix Majalengka",
+  "https://www.betonjayareadymix.com/2018/08/scg-jayamix-purwakarta.html": "SCG Jayamix Purwakarta",
+  "https://www.betonjayareadymix.com/2018/08/scg-jayamix-bandung.html": "SCG Jayamix Bandung"
+};
+// ═════════════════════════════════════════════════════════════════════
 // 📂 PARENT: holcim-ready-mix (Money-Page)
 // ➔ CHILD: Variant
 // ═════════════════════════════════════════════════════════════════════
@@ -253,10 +270,8 @@ const urlMappingBatchingPlantFromMoneyPageToMoneyChild = {
   "https://www.betonjayareadymix.com/2018/08/batching-plant-scg-cirebon.html": "Batching Plant SCG Cirebon",
   "https://www.betonjayareadymix.com/2018/08/batching-plant-scg-cianjur.html": "Batching Plant SCG Cianjur",
   "https://www.betonjayareadymix.com/2018/08/batching-plant-scg-bogor.html": "Batching Plant SCG Bogor",
-  "https://www.betonjayareadymix.com/2018/08/batching-plant-scg-bekasi.html": "Batching Plant SCG Bekasi",
-  "https://www.betonjayareadymix.com/2018/08/scg-jakarta.html": "SCG Jakarta",
-  "https://www.betonjayareadymix.com/2018/08/scg-jayamix-dki-jakarta.html": "SCG Jayamix DKI Jakarta",
-  "https://www.betonjayareadymix.com/2018/04/scg-readymix-jakarta.html": "SCG Ready Mix Jakarta"
+  "https://www.betonjayareadymix.com/2018/08/batching-plant-scg-bekasi.html": "Batching Plant SCG Bekasi"
+
 };
 const urlMappingJayamixFromMoneyPageToMoneyChild = {
   "https://www.betonjayareadymix.com/2021/03/jayamix-terdekat.html" : "Jayamix Terdekat",
@@ -1539,6 +1554,8 @@ const urlMappingSemenPutihPost = {
       urlMappingAdhimixFromMoneyPageToMoneyChild,
       
       urlMappingScgReadymixFromMoneyPageToVariant,
+     urlMappingScgReadymixFromMoneyPageToMoneyChild,
+        
       urlMappingHolcimReadymixFromMoneyPageToVariant,
       urlMappingPionirBetonFromMoneyPageToVariant,
       urlMappingPionirBetonFromMoneyPageToMoneyChild,
@@ -1764,6 +1781,22 @@ function initMaterialStrukturPost() {
             'MATERIAL_KONSTRUKSI'
         );
     }
+   if (urlMappingScgReadymixFromMoneyPageToMoneyChild[cleanUrl]) {
+        generateBreadcrumbShared(
+            urlMappingScgReadymixFromMoneyPageToMoneyChild,
+            cleanUrl,
+            [
+                { name: 'Material Konstruksi', url: 'https://www.betonjayareadymix.com/p/material-konstruksi.html' },
+                { name: 'Daftar Material Struktur Bangunan', url: 'https://www.betonjayareadymix.com/p/daftar-material-struktur-bangunan.html' },
+                { name: 'Perbandingan Material Struktur Bangunan', url: 'https://www.betonjayareadymix.com/p/perbandingan-material-struktur-bangunan.html' },
+                { name: 'Ready Mix', url: 'https://www.betonjayareadymix.com/p/ready-mix.html'},
+                { name: 'Scg Readymix', url: 'https://www.betonjayareadymix.com/p/scg-readymix.html'}
+            ],
+            'MATERIAL_KONSTRUKSI'
+        );
+    }
+    
+    
   //holcim
     if (urlMappingHolcimReadymixFromMoneyPageToVariant[cleanUrl]) {
         generateBreadcrumbShared(
