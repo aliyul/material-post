@@ -127,8 +127,7 @@ const urlMappingPerbandinganMaterialStrukturBangunanFromSub1ToMoneyMaster = {
   "https://www.betonjayareadymix.com/p/semen-putih.html": "Semen Putih",
   "https://www.betonjayareadymix.com/p/mortar-struktural.html": "Mortar Struktural",
   "https://www.betonjayareadymix.com/p/ready-mix.html": "Ready Mix",
-  "https://www.betonjayareadymix.com/p/cor-beton.html": "Cor Beton",
-  "https://www.betonjayareadymix.com/p/batching-plant.html": "Batching Plant"
+  "https://www.betonjayareadymix.com/p/cor-beton.html": "Cor Beton"
     
 };
 // ═════════════════════════════════════════════════════════════════════
