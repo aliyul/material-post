@@ -158,7 +158,6 @@ const urlMappingScgReadymixFromMoneyPageToMoneyChild = {
 // ➔ CHILD: Variant
 // ═════════════════════════════════════════════════════════════════════
 const urlMappingHolcimReadymixFromMoneyPageToVariant = {
-  "https://www.betonjayareadymix.com/2021/03/holcim-ready-mix.html": "Holcim Ready Mix",
   "https://www.betonjayareadymix.com/2021/03/harga-beton-ready-mix-holcim.html": "Harga Beton Ready Mix Holcim",
   "https://www.betonjayareadymix.com/2021/04/harga-ready-mix-holcim.html": "Harga Ready Mix Holcim",
   "https://www.betonjayareadymix.com/2021/12/harga-cor-beton-holcim-per-m3.html": "Harga Cor Beton Holcim per m3",
