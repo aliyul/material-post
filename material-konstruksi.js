@@ -140,7 +140,7 @@ const urlMappingReadyMixFromMoneyMasterToMoneyPage = {
    "https://www.betonjayareadymix.com/p/jayamix.html": "Jayamix",
   "https://www.betonjayareadymix.com/p/adhimix.html": "Adhimix",
   "https://www.betonjayareadymix.com/p/holcim-ready-mix.html": "Holcim Ready Mix",
-  "https://www.betonjayareadymix.com/p/scg-readymix.html": "SCG Ready Mix",
+  "https://www.betonjayareadymix.com/p/scg-ready-mix.html": "SCG Ready Mix",
   "https://www.betonjayareadymix.com/p/pionir-beton.html": "Pionir Beton",
   "https://www.betonjayareadymix.com/p/fresh-beton.html": "Fresh Beton",
   "https://www.betonjayareadymix.com/p/karya-beton.html": "Karya Beton",
